@@ -1,18 +1,15 @@
 
-import { assertValidTools } from "@/registry/validate-tools";
-assertValidTools();
+
 import type { Metadata } from "next";
-assertValidTools();
 import { Suspense } from "react";
-assertValidTools();
 import { notFound } from "next/navigation";
-assertValidTools();
-import { tools } from "@/registry/tools";
-assertValidTools();
-import ToolLayout from "@/components/tool-ui/ToolLayout";
-assertValidTools();
+
+import { tools, type ToolStatus } from "@/registry/tools";
+import { validateApplication } from "@/validation";
 import { getToolComponent } from "@/components/tools";
-assertValidTools();
+import ToolLayout from "@/components/tool-ui/ToolLayout";
+
+validateApplication();
 
 type ToolPageProps = {
     params: Promise<{
@@ -77,7 +74,16 @@ async function ToolDetails({ params }: ToolPageProps) {
                         This tool is planned for a future release.
                     </p>
                 </div>
+
+            ) : (tool.status as ToolStatus) === "disabled" ? (
+                <div className="rounded-xl bg-slate-100 p-5 text-slate-700 dark:bg-slate-800 dark:text-slate-200">
+                    <h2 className="font-semibold">Temporarily Unavailable</h2>
+                    <p className="mt-2 text-sm">
+                        This tool is temporarily unavailable. Please check back later.
+                    </p>
+                </div>
             ) : (
+
                 (() => {
                     const ToolComponent = getToolComponent(tool.slug);
 

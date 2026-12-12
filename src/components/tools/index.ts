@@ -30,3 +30,20 @@ export function getUnusedToolComponents() {
             !tools.some((tool) => tool.slug === slug)
     );
 }
+export function validateToolComponents(): string[] {
+    const errors: string[] = [];
+
+    for (const tool of getUnmappedActiveTools()) {
+        errors.push(
+            `Active tool "${tool.slug}" has no registered component.`
+        );
+    }
+
+    for (const slug of getUnusedToolComponents()) {
+        errors.push(
+            `Component "${slug}" is not registered in the Tool Registry.`
+        );
+    }
+
+    return errors;
+}

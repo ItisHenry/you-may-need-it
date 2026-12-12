@@ -1,9 +1,6 @@
 
 import { tools, type Tool } from "./tools";
-import {
-    getUnmappedActiveTools,
-    getUnusedToolComponents,
-} from "@/components/tools";
+
 export function validateTools(
     toolList: readonly Tool[] = tools
 ): string[] {
@@ -60,19 +57,7 @@ export function validateTools(
             }
         }
     }
-    // Kiểm tra công cụ active chưa có Component
-    for (const tool of getUnmappedActiveTools()) {
-        errors.push(
-            `Active tool "${tool.slug}" has no registered component.`
-        );
-    }
 
-    // Kiểm tra Component không có công cụ tương ứng
-    for (const slug of getUnusedToolComponents()) {
-        errors.push(
-            `Component "${slug}" is not registered in the Tool Registry.`
-        );
-    }
     return errors;
 }
 
