@@ -11,3 +11,22 @@ export const toolComponents: Partial<
 > = {
     "word-counter": WordCounter,
 };
+
+export function getToolComponent(slug: ToolSlug) {
+    return toolComponents[slug];
+}
+
+export function getUnmappedActiveTools() {
+    return tools.filter(
+        (tool) =>
+            tool.status === "active" &&
+            !toolComponents[tool.slug]
+    );
+}
+
+export function getUnusedToolComponents() {
+    return Object.keys(toolComponents).filter(
+        (slug) =>
+            !tools.some((tool) => tool.slug === slug)
+    );
+}

@@ -11,7 +11,7 @@ import { tools } from "@/registry/tools";
 assertValidTools();
 import ToolLayout from "@/components/tool-ui/ToolLayout";
 assertValidTools();
-import { toolComponents } from "@/components/tools";
+import { getToolComponent } from "@/components/tools";
 assertValidTools();
 
 type ToolPageProps = {
@@ -79,7 +79,7 @@ async function ToolDetails({ params }: ToolPageProps) {
                 </div>
             ) : (
                 (() => {
-                    const ToolComponent = toolComponents[tool.slug];
+                    const ToolComponent = getToolComponent(tool.slug);
 
                     if (!ToolComponent) {
                         return (
