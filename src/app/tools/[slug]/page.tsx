@@ -1,4 +1,5 @@
 
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { tools } from "@/registry/tools";
@@ -15,7 +16,22 @@ export function generateStaticParams() {
         slug: tool.slug,
     }));
 }
+export async function generateMetadata({
+    params,
+}: ToolPageProps): Promise<Metadata> {
+    const { slug } = await params;
 
+    const tool = tools.find((item) => item.slug === slug);
+
+    if (!tool) {
+        notFound();
+    }
+
+    return {
+        title: tool.seo.title,
+        description: tool.seo.description,
+    };
+}
 export default function ToolPage({ params }: ToolPageProps) {
     return (
         <Suspense

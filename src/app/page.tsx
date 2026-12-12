@@ -65,6 +65,19 @@ export default function Home() {
     return matchesCategory || matchesTool;
   });
 
+  const filteredTools = tools.filter((tool) => {
+    const keyword = searchTerm.trim().toLowerCase();
+
+    return (
+      tool.name.toLowerCase().includes(keyword) ||
+      tool.description.toLowerCase().includes(keyword) ||
+      tool.category.toLowerCase().includes(keyword) ||
+      tool.keywords.some((item) =>
+        item.toLowerCase().includes(keyword)
+      )
+    );
+  });
+
 
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900">
@@ -98,8 +111,10 @@ export default function Home() {
           Simple, convenient and free to use.
         </p>
 
+
         <div className="mx-auto mt-10 flex max-w-xl items-center rounded-xl border border-slate-200 bg-white px-4 py-3 shadow-sm">
           <span className="mr-3">🔍</span>
+
           <input
             type="text"
             value={searchTerm}
@@ -107,8 +122,86 @@ export default function Home() {
             placeholder="Search for a tool..."
             className="w-full bg-transparent text-sm outline-none"
           />
+
+          {searchTerm && (
+            <button
+              type="button"
+              onClick={() => setSearchTerm("")}
+              className="ml-3 whitespace-nowrap text-sm font-medium text-slate-500 hover:text-blue-600"
+            >
+              Clear
+            </button>
+          )}
         </div>
+
       </section>
+
+      {searchTerm.trim() !== "" && (
+        <section className="mx-auto max-w-6xl px-6 pb-10">
+          <h3 className="mb-5 text-xl font-bold">
+            Search Results
+          </h3>
+
+          {filteredTools.length > 0 ? (
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {filteredTools.map((tool) => (
+                <a
+                  key={tool.id}
+                  href={`/tools/${tool.slug}`}
+                  className="block rounded-xl border border-slate-200 bg-white p-5 transition hover:-translate-y-1 hover:shadow-lg"
+                >
+                  <div className="flex items-center gap-3">
+                    <span className="text-2xl">{tool.icon}</span>
+                    <h4 className="font-bold">{tool.name}</h4>
+                  </div>
+
+                  <p className="mt-2 text-sm text-slate-500">
+                    {tool.description}
+                  </p>
+
+                  <div className="mt-4 flex items-center justify-between">
+                    <span className="text-xs capitalize text-slate-500">
+                      {tool.category}
+                    </span>
+
+                    <span
+                      className={`rounded-full px-3 py-1 text-xs font-semibold ${tool.status === "active"
+                        ? "bg-green-100 text-green-700"
+                        : "bg-amber-100 text-amber-700"
+                        }`}
+                    >
+                      {tool.status === "active" ? "Available" : "Coming Soon"}
+                    </span>
+                  </div>
+                </a>
+              ))}
+            </div>
+          ) : (
+
+            <div className="rounded-2xl border border-dashed border-slate-300 bg-white px-6 py-10 text-center">
+              <div className="text-4xl">🔎</div>
+
+              <h4 className="mt-4 text-lg font-semibold text-slate-800">
+                No tools found
+              </h4>
+
+              <p className="mx-auto mt-2 max-w-md text-sm text-slate-500">
+                We couldn't find any tools matching your search.
+                Try another keyword or clear your search.
+              </p>
+
+              <button
+                type="button"
+                onClick={() => setSearchTerm("")}
+                className="mt-5 rounded-lg bg-blue-600 px-5 py-2 text-sm font-semibold text-white transition hover:bg-blue-700"
+              >
+                Clear Search
+              </button>
+            </div>
+
+          )}
+        </section>
+      )}
 
       <section id="tools" className="mx-auto max-w-6xl px-6 pb-20">
         <div className="mb-8">

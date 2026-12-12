@@ -6,8 +6,14 @@ export const tools = [
         slug: "word-counter",
         category: "text",
         description: "Count words, characters and lines in your text.",
+        keywords: ["word", "counter", "text", "character", "count"],
+        icon: "📝",
         processing: "client",
         status: "active",
+        seo: {
+            title: "Word Counter - You May Need It!",
+            description: "Count words, characters and lines quickly and easily.",
+        },
     },
     {
         id: "json-formatter",
@@ -15,8 +21,14 @@ export const tools = [
         slug: "json-formatter",
         category: "developer",
         description: "Format, validate and organize JSON data.",
+        keywords: ["json", "formatter", "format", "validate", "developer"],
+        icon: "💻",
         processing: "client",
         status: "planned",
+        seo: {
+            title: "JSON Formatter - You May Need It!",
+            description: "Format and validate JSON data online.",
+        },
     },
     {
         id: "image-compressor",
@@ -24,8 +36,14 @@ export const tools = [
         slug: "image-compressor",
         category: "image",
         description: "Compress images while maintaining good quality.",
+        keywords: ["image", "compress", "compressor", "photo", "picture"],
+        icon: "🖼️",
         processing: "client",
         status: "planned",
+        seo: {
+            title: "Image Compressor - You May Need It!",
+            description: "Compress images while maintaining good quality.",
+        },
     },
     {
         id: "pdf-merger",
@@ -33,8 +51,14 @@ export const tools = [
         slug: "pdf-merger",
         category: "pdf",
         description: "Combine multiple PDF files into one document.",
+        keywords: ["pdf", "merge", "merger", "combine", "document"],
+        icon: "📄",
         processing: "client",
         status: "planned",
+        seo: {
+            title: "PDF Merger - You May Need It!",
+            description: "Combine multiple PDF files into one document.",
+        },
     },
     {
         id: "qr-generator",
@@ -42,8 +66,14 @@ export const tools = [
         slug: "qr-generator",
         category: "qr",
         description: "Generate QR codes from text or URLs.",
+        keywords: ["qr", "code", "generator", "url", "scan"],
+        icon: "🔳",
         processing: "client",
         status: "planned",
+        seo: {
+            title: "QR Code Generator - You May Need It!",
+            description: "Generate QR codes from text or URLs.",
+        },
     },
     {
         id: "percentage-calculator",
@@ -51,8 +81,14 @@ export const tools = [
         slug: "percentage-calculator",
         category: "calculator",
         description: "Calculate percentages quickly and easily.",
+        keywords: ["percentage", "calculator", "math", "percent"],
+        icon: "🧮",
         processing: "client",
         status: "planned",
+        seo: {
+            title: "Percentage Calculator - You May Need It!",
+            description: "Calculate percentages quickly and easily.",
+        },
     },
 ] as const;
 
