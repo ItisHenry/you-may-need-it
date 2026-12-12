@@ -1,4 +1,38 @@
 
+export type ToolCategory =
+    | "pdf"
+    | "image"
+    | "text"
+    | "developer"
+    | "qr"
+    | "calculator";
+
+export type ToolStatus =
+    | "active"
+    | "planned"
+    | "disabled";
+
+export type ProcessingMode =
+    | "client"
+    | "server"
+    | "hybrid";
+
+type ToolDefinition = {
+    id: string;
+    name: string;
+    slug: string;
+    category: ToolCategory;
+    description: string;
+    keywords: readonly string[];
+    icon: string;
+    processing: ProcessingMode;
+    status: ToolStatus;
+    seo: {
+        title: string;
+        description: string;
+    };
+};
+
 export const tools = [
     {
         id: "word-counter",
@@ -90,6 +124,22 @@ export const tools = [
             description: "Calculate percentages quickly and easily.",
         },
     },
-] as const;
+] as const satisfies readonly ToolDefinition[];
 
 export type Tool = (typeof tools)[number];
+
+export function getToolBySlug(slug: string) {
+    return tools.find((tool) => tool.slug === slug);
+}
+
+export function getToolsByCategory(category: ToolCategory) {
+    return tools.filter((tool) => tool.category === category);
+}
+
+export function getToolsByStatus(status: ToolStatus) {
+    return tools.filter((tool) => tool.status === status);
+}
+
+export function getActiveTools() {
+    return getToolsByStatus("active");
+}

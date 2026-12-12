@@ -1,10 +1,18 @@
 
+import { assertValidTools } from "@/registry/validate-tools";
+assertValidTools();
 import type { Metadata } from "next";
+assertValidTools();
 import { Suspense } from "react";
+assertValidTools();
 import { notFound } from "next/navigation";
+assertValidTools();
 import { tools } from "@/registry/tools";
+assertValidTools();
 import ToolLayout from "@/components/tool-ui/ToolLayout";
+assertValidTools();
 import { toolComponents } from "@/components/tools";
+assertValidTools();
 
 type ToolPageProps = {
     params: Promise<{
