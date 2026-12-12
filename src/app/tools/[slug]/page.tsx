@@ -71,10 +71,7 @@ async function ToolDetails({ params }: ToolPageProps) {
                 </div>
             ) : (
                 (() => {
-                    const ToolComponent =
-                        toolComponents[
-                        tool.slug as keyof typeof toolComponents
-                        ];
+                    const ToolComponent = toolComponents[tool.slug];
 
                     if (!ToolComponent) {
                         return (
