@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { tools } from "@/registry/tools";
 import ToolLayout from "@/components/tool-ui/ToolLayout";
+import { toolComponents } from "@/components/tools";
 
 type ToolPageProps = {
     params: Promise<{
@@ -69,12 +70,25 @@ async function ToolDetails({ params }: ToolPageProps) {
                     </p>
                 </div>
             ) : (
-                <div className="rounded-xl bg-slate-50 p-5 dark:bg-slate-800">
-                    <h2 className="font-semibold">Tool Workspace</h2>
-                    <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
-                        The workspace for this tool will be added here.
-                    </p>
-                </div>
+                (() => {
+                    const ToolComponent =
+                        toolComponents[
+                        tool.slug as keyof typeof toolComponents
+                        ];
+
+                    if (!ToolComponent) {
+                        return (
+                            <div className="rounded-xl bg-slate-50 p-5 dark:bg-slate-800">
+                                <h2 className="font-semibold">Tool Workspace</h2>
+                                <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
+                                    The workspace for this tool will be added here.
+                                </p>
+                            </div>
+                        );
+                    }
+
+                    return <ToolComponent />;
+                })()
             )}
         </ToolLayout>
     );
