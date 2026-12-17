@@ -23,7 +23,12 @@ export function validateTools(
         } else {
             seenSlugs.add(tool.slug);
         }
-
+        // validate slug format
+        if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(tool.slug)) {
+            errors.push(
+                `Tool ${tool.id} has an invalid slug: ${tool.slug}`
+            );
+        }
         // Kiểm tra thông tin cơ bản
         if (!tool.name.trim()) {
             errors.push(`Tool ${tool.id} is missing a name.`);

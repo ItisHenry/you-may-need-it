@@ -33,7 +33,7 @@ type ToolDefinition = {
     };
 };
 
-export const tools = [
+export const tools: readonly ToolDefinition[] = [
     {
         id: "word-counter",
         name: "Word Counter",
@@ -58,7 +58,7 @@ export const tools = [
         keywords: ["json", "formatter", "format", "validate", "developer"],
         icon: "💻",
         processing: "client",
-        status: "planned",
+        status: "active",
         seo: {
             title: "JSON Formatter - You May Need It!",
             description: "Format and validate JSON data online.",
@@ -73,7 +73,7 @@ export const tools = [
         keywords: ["image", "compress", "compressor", "photo", "picture"],
         icon: "🖼️",
         processing: "client",
-        status: "planned",
+        status: "active",
         seo: {
             title: "Image Compressor - You May Need It!",
             description: "Compress images while maintaining good quality.",
@@ -88,7 +88,7 @@ export const tools = [
         keywords: ["pdf", "merge", "merger", "combine", "document"],
         icon: "📄",
         processing: "client",
-        status: "planned",
+        status: "active",
         seo: {
             title: "PDF Merger - You May Need It!",
             description: "Combine multiple PDF files into one document.",
@@ -103,7 +103,7 @@ export const tools = [
         keywords: ["qr", "code", "generator", "url", "scan"],
         icon: "🔳",
         processing: "client",
-        status: "planned",
+        status: "active",
         seo: {
             title: "QR Code Generator - You May Need It!",
             description: "Generate QR codes from text or URLs.",
@@ -118,13 +118,13 @@ export const tools = [
         keywords: ["percentage", "calculator", "math", "percent"],
         icon: "🧮",
         processing: "client",
-        status: "planned",
+        status: "active",
         seo: {
             title: "Percentage Calculator - You May Need It!",
             description: "Calculate percentages quickly and easily.",
         },
     },
-] as const satisfies readonly ToolDefinition[];
+];
 
 export type Tool = (typeof tools)[number];
 

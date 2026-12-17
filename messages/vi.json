@@ -1,0 +1,353 @@
+{
+    "site": {
+        "name": "You May Need It!",
+        "tagline": "Công cụ nhỏ. Tiện ích lớn.",
+        "description": "Những công cụ trực tuyến đơn giản, miễn phí và hữu ích cho công việc hằng ngày."
+    },
+    "footer": {
+        "tagline": "Công cụ nhỏ. Tiện ích lớn.",
+        "description": "Công cụ trực tuyến miễn phí giúp công việc hằng ngày trở nên dễ dàng hơn.",
+        "explore": "Khám phá",
+        "allTools": "Tất cả công cụ",
+        "privacy": "Chính sách quyền riêng tư",
+        "contact": "Liên hệ",
+        "copyright": "Đã đăng ký bản quyền.",
+        "socialContact": "Liên hệ với tôi qua Email hoặc X"
+    },
+    "toolPage": {
+        "home": "Trang chủ",
+        "categoryTool": "Công cụ {category}",
+        "howToUse": "Hướng dẫn sử dụng",
+        "howToUseDescription": "Nhập dữ liệu vào khu vực phía trên và chọn thao tác bạn muốn thực hiện.",
+        "backToTools": "Quay lại tất cả công cụ",
+        "comingSoon": "Sắp ra mắt",
+        "plannedDescription": "Công cụ này đang được lên kế hoạch phát triển.",
+        "unavailable": "Tạm thời không khả dụng",
+        "unavailableDescription": "Công cụ hiện tạm thời không khả dụng. Vui lòng quay lại sau.",
+        "workspace": "Khu vực công cụ",
+        "workspaceDescription": "Khu vực làm việc của công cụ này sẽ được bổ sung trong thời gian tới."
+    },
+    "navigation": {
+        "home": "Trang chủ",
+        "tools": "Công cụ",
+        "about": "Giới thiệu",
+        "support": "Hỗ trợ",
+        "privacy": "Chính sách quyền riêng tư",
+        "contact": "Liên hệ"
+    },
+    "common": {
+        "available": "Có thể sử dụng",
+        "comingSoon": "Sắp ra mắt",
+        "clear": "Xóa",
+        "copy": "Sao chép",
+        "download": "Tải xuống",
+        "reset": "Đặt lại",
+        "search": "Tìm kiếm công cụ...",
+        "noResults": "Không tìm thấy công cụ phù hợp. Hãy thử từ khóa khác."
+    },
+    "home": {
+        "eyebrow": "Công cụ đơn giản cho công việc hằng ngày",
+        "heroLine1": "Công cụ nhỏ.",
+        "heroLine2": "Tiện ích lớn.",
+        "title": "Công cụ hữu ích cho công việc hằng ngày",
+        "subtitle": "Những công cụ trực tuyến giúp việc học tập và công việc trở nên dễ dàng hơn. Đơn giản, tiện lợi và miễn phí.",
+        "allTools": "Khám phá tất cả công cụ",
+        "categories": "Khám phá các công cụ",
+        "categoryDescription": "Mọi tiện ích bạn cần, được sắp xếp tại một nơi.",
+        "supportTitle": "Ủng hộ dự án",
+        "supportDescription": "Nếu bạn thấy các công cụ hữu ích, sự ủng hộ của bạn sẽ giúp dự án tiếp tục phát triển.",
+        "searchTitle": "Tìm công cụ phù hợp",
+        "searchDescription": "Tìm kiếm trong bộ sưu tập các công cụ trực tuyến đơn giản và hữu ích.",
+        "searchPlaceholder": "Tìm kiếm công cụ...",
+        "searchResults": "Kết quả tìm kiếm",
+        "noResults": "Không tìm thấy công cụ",
+        "noResultsDescription": "Không tìm thấy công cụ phù hợp với từ khóa của bạn. Hãy thử từ khóa khác hoặc xóa nội dung tìm kiếm.",
+        "clearSearch": "Xóa tìm kiếm",
+        "noCategories": "Không tìm thấy danh mục phù hợp.",
+        "toolsAvailable": "Có {count} công cụ khả dụng",
+        "categoryDescriptions": {
+            "pdf": "Làm việc với các tệp PDF",
+            "image": "Chỉnh sửa và chuyển đổi hình ảnh",
+            "text": "Định dạng và xử lý văn bản",
+            "developer": "Tiện ích dành cho lập trình viên",
+            "qr": "Tạo và quét mã QR",
+            "calculator": "Các phép tính nhanh hằng ngày"
+        },
+        "categoriesList": {
+            "pdf": "Công cụ PDF",
+            "image": "Công cụ hình ảnh",
+            "text": "Công cụ văn bản",
+            "developer": "Công cụ lập trình",
+            "qr": "Công cụ mã QR",
+            "calculator": "Máy tính"
+        },
+        "toolNames": {
+            "word-counter": "Đếm từ",
+            "json-formatter": "Định dạng JSON",
+            "image-compressor": "Nén hình ảnh",
+            "pdf-merger": "Gộp tệp PDF",
+            "qr-generator": "Tạo mã QR",
+            "percentage-calculator": "Tính phần trăm"
+        },
+        "toolDescriptions": {
+            "word-counter": "Đếm số từ, ký tự và đoạn văn trong nội dung.",
+            "json-formatter": "Định dạng, kiểm tra và thu gọn dữ liệu JSON.",
+            "image-compressor": "Giảm dung lượng hình ảnh ngay trên trình duyệt.",
+            "pdf-merger": "Kết hợp nhiều tệp PDF thành một tài liệu.",
+            "qr-generator": "Tạo mã QR từ văn bản hoặc đường liên kết.",
+            "percentage-calculator": "Tính toán phần trăm nhanh chóng và dễ dàng."
+        }
+    },
+    "tools": {
+        "wordCounter": {
+            "title": "Đếm từ",
+            "subtitle": "Đếm số từ, ký tự và dòng trong văn bản của bạn.",
+            "inputLabel": "Nhập văn bản",
+            "placeholder": "Nhập hoặc dán văn bản vào đây...",
+            "copied": "Đã sao chép!",
+            "copy": "Sao chép văn bản",
+            "download": "Tải xuống TXT",
+            "clear": "Xóa văn bản",
+            "statistics": "Thống kê văn bản",
+            "words": "Số từ",
+            "characters": "Số ký tự",
+            "withoutSpaces": "Không tính khoảng trắng",
+            "lines": "Số dòng",
+            "paragraphs": "Số đoạn văn",
+            "readingTime": "Thời gian đọc (phút)",
+            "copyError": "Không thể sao chép văn bản. Vui lòng thử lại.",
+            "clearConfirmation": "Bạn có chắc chắn muốn xóa toàn bộ văn bản không?"
+        },
+        "jsonFormatter": {
+            "inputLabel": "JSON đầu vào",
+            "inputPlaceholder": "Dán dữ liệu JSON vào đây, ví dụ: name là John, age là 25.",
+            "outputLabel": "Kết quả",
+            "outputPlaceholder": "JSON sau khi xử lý sẽ xuất hiện tại đây.",
+            "format": "Định dạng JSON",
+            "minify": "Thu gọn JSON",
+            "copyOutput": "Sao chép kết quả",
+            "clear": "Xóa",
+            "formatSuccess": "Định dạng JSON thành công.",
+            "minifySuccess": "Thu gọn JSON thành công.",
+            "copySuccess": "Đã sao chép vào bộ nhớ tạm!",
+            "copyError": "Không thể sao chép. Vui lòng sao chép thủ công.",
+            "invalidJson": "JSON không hợp lệ",
+            "errorTitle": "Lỗi JSON:"
+        },
+        "imageCompressor": {
+            "uploadDescription": "Chọn ảnh JPG, PNG hoặc WebP (dung lượng tối đa 20 MB).",
+            "chooseImage": "Chọn ảnh",
+            "imageQuality": "Chất lượng ảnh",
+            "smallerFile": "Dung lượng nhỏ hơn",
+            "higherQuality": "Chất lượng cao hơn",
+            "originalImage": "Ảnh gốc",
+            "compressedImage": "Ảnh sau khi nén",
+            "originalAlt": "Xem trước ảnh gốc",
+            "compressedAlt": "Xem trước ảnh đã nén",
+            "size": "Dung lượng",
+            "processing": "Đang xử lý ảnh...",
+            "waitingResult": "Đang chờ kết quả...",
+            "savedMessage": "Dung lượng ảnh đã giảm {percent}%.",
+            "downloadImage": "Tải ảnh xuống",
+            "clear": "Xóa",
+            "readError": "Không thể đọc ảnh này.",
+            "browserError": "Trình duyệt không hỗ trợ xử lý ảnh.",
+            "compressionError": "Không thể nén ảnh.",
+            "unknownError": "Đã xảy ra lỗi. Vui lòng thử lại.",
+            "invalidImage": "Vui lòng chọn một tệp ảnh hợp lệ.",
+            "unsupportedFormat": "Vui lòng chọn ảnh JPG, PNG hoặc WebP.",
+            "fileTooLarge": "Vui lòng chọn ảnh có dung lượng nhỏ hơn 20 MB."
+        },
+        "pdfMerger": {
+            "uploadDescription": "Chọn từ hai tệp PDF trở lên để gộp thành một tài liệu.",
+            "chooseFiles": "Chọn tệp PDF",
+            "privacy": "Tệp của bạn được xử lý trực tiếp trên trình duyệt.",
+            "selectedFiles": "Các tệp đã chọn ({count})",
+            "clearAll": "Xóa tất cả",
+            "moveUp": "Di chuyển tệp lên",
+            "moveDown": "Di chuyển tệp xuống",
+            "remove": "Xóa tệp",
+            "reorderHint": "Sử dụng nút mũi tên lên và xuống để sắp xếp thứ tự các tệp PDF.",
+            "merging": "Đang gộp...",
+            "mergeButton": "Gộp các tệp PDF",
+            "invalidFile": "Chỉ chấp nhận tệp PDF.",
+            "minimumFiles": "Vui lòng chọn ít nhất hai tệp PDF.",
+            "success": "Đã gộp các tệp PDF thành công!",
+            "mergeError": "Không thể gộp các tệp này. Vui lòng kiểm tra tệp PDF có hợp lệ và không được bảo vệ bằng mật khẩu."
+        },
+        "qrGenerator": {
+            "inputLabel": "Nhập văn bản hoặc đường dẫn website",
+            "placeholder": "Nhập văn bản hoặc dán đường liên kết tại đây...",
+            "characterCount": "{count}/2000 ký tự",
+            "clear": "Xóa",
+            "resultTitle": "Mã QR của bạn",
+            "imageAlt": "Mã QR đã tạo",
+            "scanHint": "Sử dụng camera điện thoại để quét mã QR này.",
+            "preparing": "Đang chuẩn bị...",
+            "download": "Tải xuống PNG",
+            "generateError": "Không thể tạo mã QR này.",
+            "downloadError": "Không thể tải mã QR xuống."
+        },
+        "percentageCalculator": {
+            "calculationType": "Loại phép tính",
+            "modeOf": "X% của Y bằng bao nhiêu?",
+            "modeWhatPercent": "X chiếm bao nhiêu phần trăm của Y?",
+            "modeChange": "Tính tỷ lệ phần trăm tăng hoặc giảm",
+            "originalValue": "Giá trị ban đầu",
+            "newValue": "Giá trị mới",
+            "firstValue": "Giá trị thứ nhất",
+            "secondValue": "Giá trị thứ hai",
+            "result": "Kết quả",
+            "enterBothValues": "Vui lòng nhập đầy đủ cả hai giá trị.",
+            "secondCannotBeZero": "Giá trị thứ hai không được bằng 0.",
+            "originalCannotBeZero": "Giá trị ban đầu không được bằng 0.",
+            "invalidNumber": "Vui lòng nhập các giá trị số hợp lệ.",
+            "increase": "Tăng",
+            "decrease": "Giảm",
+            "noChange": "Không thay đổi",
+            "reset": "Đặt lại"
+        }
+    },
+    "about": {
+        "metaTitle": "Về chúng tôi",
+        "metaDescription": "Tìm hiểu về You May Need It! và bộ công cụ trực tuyến miễn phí, hữu ích của chúng tôi.",
+        "eyebrow": "Về chúng tôi",
+        "heroLine1": "Công cụ nhỏ.",
+        "heroLine2": "Tiện ích lớn.",
+        "intro": "You May Need It! là bộ sưu tập các công cụ trực tuyến thiết thực, giúp công việc, học tập và những tác vụ kỹ thuật số hằng ngày trở nên dễ dàng hơn.",
+        "introSecondary": "Chúng tôi tin rằng những công cụ hữu ích nên đơn giản, dễ tiếp cận và dễ sử dụng với tất cả mọi người.",
+        "missionLabel": "Sứ mệnh của chúng tôi",
+        "missionTitle": "Giúp các tác vụ kỹ thuật số hằng ngày trở nên dễ dàng hơn",
+        "missionDescription": "Sứ mệnh của chúng tôi là cung cấp những công cụ trực tuyến đơn giản, giúp tiết kiệm thời gian và loại bỏ những thao tác phức tạp không cần thiết.",
+        "valuesTitle": "Những giá trị chúng tôi theo đuổi",
+        "valuesSubtitle": "Các nguyên tắc định hướng mọi công cụ chúng tôi xây dựng.",
+        "values": {
+            "simple": {
+                "title": "Đơn giản ngay từ thiết kế",
+                "description": "Công cụ hữu ích nên dễ hiểu và dễ sử dụng."
+            },
+            "free": {
+                "title": "Miễn phí và dễ tiếp cận",
+                "description": "Chúng tôi muốn giúp mọi người thực hiện các tác vụ kỹ thuật số hằng ngày dễ dàng hơn mà không đặt những tính năng thiết yếu sau rào cản trả phí."
+            },
+            "privacy": {
+                "title": "Quyền riêng tư là quan trọng",
+                "description": "Chúng tôi ưu tiên xử lý dữ liệu ngay trên trình duyệt khi phù hợp và hạn chế thu thập những thông tin không cần thiết."
+            },
+            "improving": {
+                "title": "Không ngừng cải thiện",
+                "description": "Chúng tôi liên tục tìm kiếm ý tưởng mới và cải thiện các công cụ hiện có dựa trên nhu cầu thực tế."
+            }
+        },
+        "categoriesTitle": "Khám phá các danh mục công cụ",
+        "categoriesSubtitle": "Bộ sưu tập công cụ ngày càng mở rộng, đáp ứng nhiều nhu cầu khác nhau.",
+        "categories": {
+            "pdf": {
+                "title": "Công cụ PDF",
+                "description": "Làm việc với tài liệu thuận tiện hơn."
+            },
+            "image": {
+                "title": "Công cụ hình ảnh",
+                "description": "Thay đổi kích thước, nén và quản lý hình ảnh."
+            },
+            "text": {
+                "title": "Công cụ văn bản",
+                "description": "Định dạng, đếm và sắp xếp văn bản."
+            },
+            "developer": {
+                "title": "Công cụ dành cho lập trình viên",
+                "description": "Các tiện ích hữu ích cho công việc phát triển phần mềm hằng ngày."
+            },
+            "qr": {
+                "title": "Công cụ QR",
+                "description": "Tạo mã QR cho nhiều mục đích khác nhau."
+            },
+            "calculator": {
+                "title": "Công cụ tính toán",
+                "description": "Thực hiện nhanh các phép tính thường ngày."
+            }
+        },
+        "ctaTitle": "Tìm công cụ bạn cần",
+        "ctaDescription": "Khám phá bộ công cụ trực tuyến miễn phí và giúp công việc hằng ngày trở nên dễ dàng hơn.",
+        "ctaButton": "Khám phá tất cả công cụ"
+    },
+    "contact": {
+        "emailLabel": "Email",
+        "xLabel": "Theo dõi tôi trên X",
+        "metaTitle": "Liên hệ",
+        "metaDescription": "Liên hệ với You May Need It! để báo lỗi, đề xuất công cụ hoặc gửi phản hồi.",
+        "eyebrow": "Liên hệ",
+        "title": "Chúng tôi rất mong nhận được phản hồi từ bạn",
+        "description": "Những góp ý của bạn giúp chúng tôi cải thiện công cụ để chúng trở nên hữu ích, đáng tin cậy và thuận tiện hơn.",
+        "topics": {
+            "problem": {
+                "title": "Báo cáo sự cố",
+                "description": "Bạn phát hiện lỗi hoặc có tính năng hoạt động không như mong đợi? Hãy cho chúng tôi biết."
+            },
+            "suggestion": {
+                "title": "Đề xuất công cụ",
+                "description": "Bạn có ý tưởng về một công cụ trực tuyến hữu ích? Chúng tôi rất mong được lắng nghe."
+            },
+            "feedback": {
+                "title": "Chia sẻ phản hồi",
+                "description": "Hãy cho chúng tôi biết điều bạn yêu thích và những điểm chúng tôi có thể cải thiện."
+            }
+        },
+        "contactTitle": "Kết nối với chúng tôi",
+        "contactDescription": "Kênh liên hệ chính thức sẽ được công bố tại đây khi sẵn sàng.",
+        "contactNote": "Trong thời gian chờ đợi, bạn có thể khám phá những công cụ hiện đang có trên website.",
+        "ctaButton": "Khám phá tất cả công cụ"
+    },
+    "privacy": {
+        "metaTitle": "Chính sách quyền riêng tư",
+        "metaDescription": "Tìm hiểu cách You May Need It! xử lý thông tin khi bạn sử dụng website và các công cụ trực tuyến.",
+        "eyebrow": "Quyền riêng tư",
+        "title": "Quyền riêng tư của bạn rất quan trọng",
+        "description": "Trang này giải thích cách chúng tôi xử lý thông tin khi bạn truy cập website và sử dụng các công cụ.",
+        "sections": {
+            "introduction": {
+                "title": "1. Giới thiệu",
+                "paragraphs": [
+                    "Chào mừng bạn đến với You May Need It! Chúng tôi cung cấp các công cụ trực tuyến miễn phí để hỗ trợ những tác vụ kỹ thuật số hằng ngày.",
+                    "Chúng tôi coi trọng quyền riêng tư và hướng đến việc hạn chế thu thập cũng như xử lý thông tin cá nhân."
+                ]
+            },
+            "processing": {
+                "title": "2. Cách các công cụ xử lý dữ liệu",
+                "paragraphs": [
+                    "Khi có thể, các công cụ của chúng tôi sẽ xử lý tệp và văn bản được hỗ trợ trực tiếp trên trình duyệt của bạn.",
+                    "Nội dung chỉ được xử lý trên trình duyệt sẽ không được chủ động tải lên máy chủ của chúng tôi để xử lý.",
+                    "Một số tính năng có thể hoạt động khác đi khi website được phát triển. Vui lòng tránh nhập thông tin nhạy cảm hoặc bảo mật, trừ khi công cụ giải thích rõ cách thông tin đó được xử lý."
+                ]
+            },
+            "website": {
+                "title": "3. Dữ liệu website",
+                "paragraphs": [
+                    "Các nhà cung cấp dịch vụ lưu trữ và hạ tầng có thể xử lý những thông tin kỹ thuật như địa chỉ IP, loại trình duyệt, thông tin thiết bị và dữ liệu yêu cầu từ máy chủ.",
+                    "Thông tin này có thể được sử dụng để duy trì bảo mật website, khắc phục sự cố và cải thiện độ ổn định."
+                ]
+            },
+            "thirdParty": {
+                "title": "4. Dịch vụ bên thứ ba",
+                "paragraphs": [
+                    "Chúng tôi có thể sử dụng các dịch vụ bên thứ ba cho việc lưu trữ, bảo mật, phân tích và vận hành website.",
+                    "Các dịch vụ này có thể xử lý thông tin kỹ thuật theo chính sách quyền riêng tư và điều khoản riêng của họ."
+                ]
+            },
+            "changes": {
+                "title": "5. Thay đổi chính sách",
+                "paragraphs": [
+                    "Chúng tôi có thể cập nhật Chính sách quyền riêng tư này khi website, các công cụ và cách xử lý dữ liệu có thay đổi.",
+                    "Phiên bản mới nhất của chính sách sẽ luôn được công bố trên trang này."
+                ]
+            },
+            "contact": {
+                "title": "6. Liên hệ",
+                "paragraphs": [
+                    "Nếu có câu hỏi về Chính sách quyền riêng tư này, vui lòng liên hệ với chúng tôi thông qua kênh liên hệ chính thức."
+                ]
+            }
+        },
+        "thankYou": "Cảm ơn bạn đã sử dụng You May Need It!"
+    }
+}

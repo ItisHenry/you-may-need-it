@@ -1,0 +1,353 @@
+{
+    "site": {
+        "name": "You May Need It!",
+        "tagline": "Small tools. Big convenience.",
+        "description": "Simple, free and useful online tools for everyday tasks."
+    },
+    "footer": {
+        "tagline": "Small tools. Big convenience.",
+        "description": "Free online tools to make everyday tasks easier.",
+        "explore": "Explore",
+        "allTools": "All Tools",
+        "privacy": "Privacy Policy",
+        "contact": "Contact",
+        "copyright": "All rights reserved.",
+        "socialContact": "Contact me via Email or X"
+    },
+    "toolPage": {
+        "home": "Home",
+        "categoryTool": "{category} Tool",
+        "howToUse": "How to use this tool",
+        "howToUseDescription": "Enter your data in the workspace above and choose the action you want to perform.",
+        "backToTools": "Back to all tools",
+        "comingSoon": "Coming Soon",
+        "plannedDescription": "This tool is planned for a future release.",
+        "unavailable": "Temporarily Unavailable",
+        "unavailableDescription": "This tool is temporarily unavailable. Please check back later.",
+        "workspace": "Tool Workspace",
+        "workspaceDescription": "The workspace for this tool will be added here."
+    },
+    "navigation": {
+        "home": "Home",
+        "tools": "Tools",
+        "about": "About",
+        "support": "Support",
+        "privacy": "Privacy Policy",
+        "contact": "Contact"
+    },
+    "common": {
+        "available": "Available",
+        "comingSoon": "Coming Soon",
+        "clear": "Clear",
+        "copy": "Copy",
+        "download": "Download",
+        "reset": "Reset",
+        "search": "Search tools...",
+        "noResults": "No tools found. Try another search."
+    },
+    "home": {
+        "eyebrow": "Simple tools for everyday tasks",
+        "heroLine1": "Small tools.",
+        "heroLine2": "Big convenience.",
+        "title": "Useful tools for everyday tasks",
+        "subtitle": "Useful online tools to make your work and study easier. Simple, convenient and free to use.",
+        "allTools": "Explore All Tools",
+        "categories": "Explore our tools",
+        "categoryDescription": "Everything you need, organized in one place.",
+        "supportTitle": "Support the Project",
+        "supportDescription": "Enjoying these tools? Your support helps us keep improving.",
+        "searchTitle": "Find the right tool",
+        "searchDescription": "Search our collection of simple and useful online tools.",
+        "searchPlaceholder": "Search for a tool...",
+        "searchResults": "Search Results",
+        "noResults": "No tools found",
+        "noResultsDescription": "We couldn't find any tools matching your search. Try another keyword or clear your search.",
+        "clearSearch": "Clear Search",
+        "noCategories": "No matching categories found.",
+        "toolsAvailable": "{count} tools available",
+        "categoryDescriptions": {
+            "pdf": "Work with PDF files",
+            "image": "Edit and convert images",
+            "text": "Format and manage text",
+            "developer": "Utilities for developers",
+            "qr": "Create and scan QR codes",
+            "calculator": "Quick everyday calculations"
+        },
+        "categoriesList": {
+            "pdf": "PDF Tools",
+            "image": "Image Tools",
+            "text": "Text Tools",
+            "developer": "Developer Tools",
+            "qr": "QR Tools",
+            "calculator": "Calculators"
+        },
+        "toolNames": {
+            "word-counter": "Word Counter",
+            "json-formatter": "JSON Formatter",
+            "image-compressor": "Image Compressor",
+            "pdf-merger": "PDF Merger",
+            "qr-generator": "QR Code Generator",
+            "percentage-calculator": "Percentage Calculator"
+        },
+        "toolDescriptions": {
+            "word-counter": "Count words, characters and paragraphs in your text.",
+            "json-formatter": "Format, validate and minify JSON data.",
+            "image-compressor": "Reduce image file size directly in your browser.",
+            "pdf-merger": "Combine multiple PDF files into one document.",
+            "qr-generator": "Create QR codes from text or links.",
+            "percentage-calculator": "Calculate percentages quickly and easily."
+        }
+    },
+    "tools": {
+        "wordCounter": {
+            "title": "Word Counter",
+            "subtitle": "Count words, characters and lines in your text.",
+            "inputLabel": "Enter your text",
+            "placeholder": "Type or paste your text here...",
+            "copied": "Copied!",
+            "copy": "Copy text",
+            "download": "Download TXT",
+            "clear": "Clear text",
+            "statistics": "Text statistics",
+            "words": "Words",
+            "characters": "Characters",
+            "withoutSpaces": "Without spaces",
+            "lines": "Lines",
+            "paragraphs": "Paragraphs",
+            "readingTime": "Reading time (min)",
+            "copyError": "Unable to copy text. Please try again.",
+            "clearConfirmation": "Are you sure you want to clear all text?"
+        },
+        "jsonFormatter": {
+            "inputLabel": "Input JSON",
+            "inputPlaceholder": "Paste your JSON here, for example: name is John and age is 25.",
+            "outputLabel": "Output",
+            "outputPlaceholder": "Your formatted JSON will appear here.",
+            "format": "Format JSON",
+            "minify": "Minify JSON",
+            "copyOutput": "Copy Output",
+            "clear": "Clear",
+            "formatSuccess": "JSON formatted successfully.",
+            "minifySuccess": "JSON minified successfully.",
+            "copySuccess": "Copied to clipboard!",
+            "copyError": "Unable to copy. Please copy the text manually.",
+            "invalidJson": "Invalid JSON",
+            "errorTitle": "JSON Error:"
+        },
+        "imageCompressor": {
+            "uploadDescription": "Choose a JPG, PNG or WebP image (maximum 20 MB).",
+            "chooseImage": "Choose Image",
+            "imageQuality": "Image Quality",
+            "smallerFile": "Smaller file",
+            "higherQuality": "Higher quality",
+            "originalImage": "Original Image",
+            "compressedImage": "Compressed Image",
+            "originalAlt": "Original image preview",
+            "compressedAlt": "Compressed image preview",
+            "size": "Size",
+            "processing": "Processing image...",
+            "waitingResult": "Waiting for result...",
+            "savedMessage": "File size reduced by {percent}%.",
+            "downloadImage": "Download Image",
+            "clear": "Clear",
+            "readError": "Cannot read this image.",
+            "browserError": "Your browser does not support image processing.",
+            "compressionError": "Image compression failed.",
+            "unknownError": "Something went wrong.",
+            "invalidImage": "Please select a valid image.",
+            "unsupportedFormat": "Please select a JPG, PNG or WebP image.",
+            "fileTooLarge": "Please select an image smaller than 20 MB."
+        },
+        "pdfMerger": {
+            "uploadDescription": "Select two or more PDF files to combine.",
+            "chooseFiles": "Choose PDF Files",
+            "privacy": "Your files are processed locally in your browser.",
+            "selectedFiles": "Selected Files ({count})",
+            "clearAll": "Clear All",
+            "moveUp": "Move file up",
+            "moveDown": "Move file down",
+            "remove": "Remove",
+            "reorderHint": "Use the up and down buttons to arrange the order of your PDF files.",
+            "merging": "Merging...",
+            "mergeButton": "Merge PDF Files",
+            "invalidFile": "Only PDF files are accepted.",
+            "minimumFiles": "Please select at least two PDF files.",
+            "success": "PDF files merged successfully!",
+            "mergeError": "Unable to merge these files. Please check that all PDFs are valid and not password-protected."
+        },
+        "qrGenerator": {
+            "inputLabel": "Enter text or website URL",
+            "placeholder": "Enter text or paste a link here...",
+            "characterCount": "{count}/2000 characters",
+            "clear": "Clear",
+            "resultTitle": "Your QR Code",
+            "imageAlt": "Generated QR Code",
+            "scanHint": "Scan this QR code with your phone camera.",
+            "preparing": "Preparing...",
+            "download": "Download PNG",
+            "generateError": "Unable to generate this QR code.",
+            "downloadError": "Unable to download the QR code."
+        },
+        "percentageCalculator": {
+            "calculationType": "Calculation Type",
+            "modeOf": "What is X% of Y?",
+            "modeWhatPercent": "X is what percent of Y?",
+            "modeChange": "Percentage increase or decrease",
+            "originalValue": "Original Value",
+            "newValue": "New Value",
+            "firstValue": "First Value",
+            "secondValue": "Second Value",
+            "result": "Result",
+            "enterBothValues": "Please enter both values.",
+            "secondCannotBeZero": "The second value must not be zero.",
+            "originalCannotBeZero": "The original value must not be zero.",
+            "invalidNumber": "Please enter valid numeric values.",
+            "increase": "Increase",
+            "decrease": "Decrease",
+            "noChange": "No change",
+            "reset": "Reset"
+        }
+    },
+    "about": {
+        "metaTitle": "About Us",
+        "metaDescription": "Learn more about You May Need It! and our collection of free, useful online tools.",
+        "eyebrow": "About Us",
+        "heroLine1": "Small tools.",
+        "heroLine2": "Big convenience.",
+        "intro": "You May Need It! is a collection of practical online tools designed to make everyday work, study and digital tasks easier.",
+        "introSecondary": "We believe useful tools should be simple, accessible and easy for everyone to use.",
+        "missionLabel": "Our Mission",
+        "missionTitle": "Making everyday digital tasks easier",
+        "missionDescription": "Our mission is to provide straightforward online tools that save time and reduce unnecessary complexity.",
+        "valuesTitle": "What We Believe In",
+        "valuesSubtitle": "The principles behind every tool we build.",
+        "values": {
+            "simple": {
+                "title": "Simple by Design",
+                "description": "Useful tools should be easy to understand and effortless to use."
+            },
+            "free": {
+                "title": "Free and Accessible",
+                "description": "We want to make everyday digital tasks easier without putting essential features behind a paywall."
+            },
+            "privacy": {
+                "title": "Privacy Matters",
+                "description": "We prioritize browser-based processing whenever practical and aim to minimize unnecessary data collection."
+            },
+            "improving": {
+                "title": "Always Improving",
+                "description": "We continue exploring new ideas and improving existing tools based on everyday needs."
+            }
+        },
+        "categoriesTitle": "Explore Our Tool Categories",
+        "categoriesSubtitle": "A growing collection of tools for different needs.",
+        "categories": {
+            "pdf": {
+                "title": "PDF Tools",
+                "description": "Work with documents more conveniently."
+            },
+            "image": {
+                "title": "Image Tools",
+                "description": "Resize, compress and manage images."
+            },
+            "text": {
+                "title": "Text Tools",
+                "description": "Format, count and organize text."
+            },
+            "developer": {
+                "title": "Developer Tools",
+                "description": "Useful utilities for everyday development."
+            },
+            "qr": {
+                "title": "QR Tools",
+                "description": "Create QR codes for different purposes."
+            },
+            "calculator": {
+                "title": "Calculators",
+                "description": "Make everyday calculations easier."
+            }
+        },
+        "ctaTitle": "Find the tool you need",
+        "ctaDescription": "Explore our collection of free online tools and make everyday tasks easier.",
+        "ctaButton": "Explore All Tools"
+    },
+    "contact": {
+        "emailLabel": "Email",
+        "xLabel": "Follow me on X",
+        "metaTitle": "Contact Us",
+        "metaDescription": "Get in touch with You May Need It! to report issues, suggest tools or share feedback.",
+        "eyebrow": "Contact",
+        "title": "We'd Love to Hear from You",
+        "description": "Your feedback helps us make our tools more useful, reliable and convenient.",
+        "topics": {
+            "problem": {
+                "title": "Report a Problem",
+                "description": "Found a bug or something doesn't work as expected? Let us know."
+            },
+            "suggestion": {
+                "title": "Suggest a Tool",
+                "description": "Have an idea for a useful online tool? We'd love to hear about it."
+            },
+            "feedback": {
+                "title": "Share Feedback",
+                "description": "Tell us what you like and what we could improve."
+            }
+        },
+        "contactTitle": "Get in Touch",
+        "contactDescription": "Our official contact channel will be published here when it is ready.",
+        "contactNote": "In the meantime, feel free to explore the tools currently available on our website.",
+        "ctaButton": "Explore All Tools"
+    },
+    "privacy": {
+        "metaTitle": "Privacy Policy",
+        "metaDescription": "Learn how You May Need It! handles information when you use our website and online tools.",
+        "eyebrow": "Privacy",
+        "title": "Your Privacy Matters",
+        "description": "This page explains how we handle information when you visit our website and use our tools.",
+        "sections": {
+            "introduction": {
+                "title": "1. Introduction",
+                "paragraphs": [
+                    "Welcome to You May Need It! We provide free online tools to help with everyday digital tasks.",
+                    "We value your privacy and aim to minimize the collection and processing of personal information."
+                ]
+            },
+            "processing": {
+                "title": "2. How Our Tools Process Data",
+                "paragraphs": [
+                    "Whenever possible, our tools process supported files and text directly in your browser.",
+                    "Content processed only in your browser is not intentionally uploaded to our servers for processing.",
+                    "Some features may work differently as the website evolves. Please avoid entering sensitive or confidential information unless a tool clearly explains how that information is handled."
+                ]
+            },
+            "website": {
+                "title": "3. Website Data",
+                "paragraphs": [
+                    "Our hosting and infrastructure providers may process technical information such as IP addresses, browser types, device information and server request data.",
+                    "This information may be used to maintain website security, troubleshoot problems and improve reliability."
+                ]
+            },
+            "thirdParty": {
+                "title": "4. Third-Party Services",
+                "paragraphs": [
+                    "We may use third-party services for hosting, security, analytics and website operations.",
+                    "These services may process technical information according to their own privacy policies and terms."
+                ]
+            },
+            "changes": {
+                "title": "5. Changes to This Policy",
+                "paragraphs": [
+                    "We may update this Privacy Policy as our website, tools and data practices change.",
+                    "The latest version of this policy will always be published on this page."
+                ]
+            },
+            "contact": {
+                "title": "6. Contact",
+                "paragraphs": [
+                    "If you have questions about this Privacy Policy, please contact us through our official contact channel."
+                ]
+            }
+        },
+        "thankYou": "Thank you for using You May Need It!"
+    }
+}

@@ -1,8 +1,12 @@
 
 import type { ComponentType } from "react";
 import { tools, type Tool } from "@/registry/tools";
-
+import JsonFormatter from "./JsonFormatter";
 import WordCounter from "./WordCounter";
+import ImageCompressor from "./ImageCompressor";
+import PdfMerger from "./PdfMerger";
+import QRCodeGenerator from "./QRCodeGenerator";
+import PercentageCalculator from "./PercentageCalculator";
 
 type ToolSlug = Tool["slug"];
 
@@ -10,6 +14,11 @@ export const toolComponents: Partial<
     Record<ToolSlug, ComponentType>
 > = {
     "word-counter": WordCounter,
+    "json-formatter": JsonFormatter,
+    "image-compressor": ImageCompressor,
+    "pdf-merger": PdfMerger,
+    "qr-generator": QRCodeGenerator,
+    "percentage-calculator": PercentageCalculator,
 };
 
 export function getToolComponent(slug: ToolSlug) {
