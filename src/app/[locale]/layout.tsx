@@ -10,6 +10,7 @@ import "../globals.css";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import { routing } from "@/i18n/routing";
+import Script from "next/script";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -83,6 +84,13 @@ export default async function RootLayout({
           {children}
           <SiteFooter />
         </NextIntlClientProvider>
+
+        <Script
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          strategy="afterInteractive"
+          type="module"
+          data-cf-beacon='{"token":"52c38dbf0fa64f9da5f701316084c0fd"}'
+        />
       </body>
     </html>
   );
