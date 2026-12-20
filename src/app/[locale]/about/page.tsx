@@ -17,6 +17,7 @@ const categories = [
     { icon: "💻", key: "developer" },
     { icon: "🔳", key: "qr" },
     { icon: "🧮", key: "calculator" },
+    { icon: "🎬", key: "video" },
 ] as const;
 
 export async function generateMetadata(): Promise<Metadata> {

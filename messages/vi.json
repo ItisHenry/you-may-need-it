@@ -71,7 +71,8 @@
             "text": "Định dạng và xử lý văn bản",
             "developer": "Tiện ích dành cho lập trình viên",
             "qr": "Tạo và quét mã QR",
-            "calculator": "Các phép tính nhanh hằng ngày"
+            "calculator": "Các phép tính nhanh hằng ngày",
+            "video": "Xem và quản lý các tệp video"
         },
         "categoriesList": {
             "pdf": "Công cụ PDF",
@@ -79,7 +80,8 @@
             "text": "Công cụ văn bản",
             "developer": "Công cụ lập trình",
             "qr": "Công cụ mã QR",
-            "calculator": "Máy tính"
+            "calculator": "Máy tính",
+            "video": "Công cụ video"
         },
         "toolNames": {
             "word-counter": "Đếm từ",
@@ -87,7 +89,8 @@
             "image-compressor": "Nén hình ảnh",
             "pdf-merger": "Gộp tệp PDF",
             "qr-generator": "Tạo mã QR",
-            "percentage-calculator": "Tính phần trăm"
+            "percentage-calculator": "Tính phần trăm",
+            "video-metadata-viewer": "Trình xem thông tin video"
         },
         "toolDescriptions": {
             "word-counter": "Đếm số từ, ký tự và đoạn văn trong nội dung.",
@@ -95,7 +98,8 @@
             "image-compressor": "Giảm dung lượng hình ảnh ngay trên trình duyệt.",
             "pdf-merger": "Kết hợp nhiều tệp PDF thành một tài liệu.",
             "qr-generator": "Tạo mã QR từ văn bản hoặc đường liên kết.",
-            "percentage-calculator": "Tính toán phần trăm nhanh chóng và dễ dàng."
+            "percentage-calculator": "Tính toán phần trăm nhanh chóng và dễ dàng.",
+            "video-metadata-viewer": "Xem thông tin tệp video, thời lượng và độ phân giải trực tiếp trên trình duyệt."
         }
     },
     "tools": {
@@ -206,6 +210,17 @@
             "decrease": "Giảm",
             "noChange": "Không thay đổi",
             "reset": "Đặt lại"
+        },
+        "videoMetadataViewer": {
+            "uploadDescription": "Chọn một tệp video để xem thông tin.",
+            "chooseVideo": "Chọn video",
+            "fileName": "Tên tệp",
+            "fileType": "Định dạng tệp",
+            "fileSize": "Dung lượng",
+            "duration": "Thời lượng",
+            "resolution": "Độ phân giải",
+            "unknown": "Không xác định",
+            "clear": "Xóa"
         }
     },
     "about": {
@@ -265,6 +280,10 @@
             "calculator": {
                 "title": "Công cụ tính toán",
                 "description": "Thực hiện nhanh các phép tính thường ngày."
+            },
+            "video": {
+                "title": "Công cụ video",
+                "description": "Xem thông tin và quản lý các tệp video."
             }
         },
         "ctaTitle": "Tìm công cụ bạn cần",

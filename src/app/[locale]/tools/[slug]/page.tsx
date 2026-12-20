@@ -30,6 +30,7 @@ const toolTranslationKeys = {
     "pdf-merger": "pdf-merger",
     "qr-generator": "qr-generator",
     "percentage-calculator": "percentage-calculator",
+    "video-metadata-viewer": "video-metadata-viewer",
 } as const;
 
 type TranslatableToolSlug = keyof typeof toolTranslationKeys;

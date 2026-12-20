@@ -7,12 +7,13 @@ import { useTranslations } from "next-intl";
 import { tools } from "@/registry/tools";
 
 const categories = [
-  { id: "pdf", icon: "📄" },
-  { id: "image", icon: "🖼️" },
-  { id: "text", icon: "📝" },
-  { id: "developer", icon: "💻" },
-  { id: "qr", icon: "🔳" },
-  { id: "calculator", icon: "🧮" },
+  { icon: "📄", id: "pdf" },
+  { icon: "🖼️", id: "image" },
+  { icon: "📝", id: "text" },
+  { icon: "💻", id: "developer" },
+  { icon: "🔳", id: "qr" },
+  { icon: "🧮", id: "calculator" },
+  { icon: "🎬", id: "video" },
 ] as const;
 
 export default function Home() {

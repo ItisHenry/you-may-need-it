@@ -5,7 +5,8 @@ export type ToolCategory =
     | "text"
     | "developer"
     | "qr"
-    | "calculator";
+    | "calculator"
+    | "video";
 
 export type ToolStatus =
     | "active"
@@ -122,6 +123,28 @@ export const tools: readonly ToolDefinition[] = [
         seo: {
             title: "Percentage Calculator - You May Need It!",
             description: "Calculate percentages quickly and easily.",
+        },
+    },
+    {
+        id: "video-metadata-viewer",
+        name: "Video Metadata Viewer",
+        slug: "video-metadata-viewer",
+        category: "video",
+        description: "View video file information, duration, and resolution.",
+        keywords: [
+            "video",
+            "metadata",
+            "duration",
+            "resolution",
+            "file information",
+        ],
+        icon: "🎬",
+        processing: "client",
+        status: "active",
+        seo: {
+            title: "Video Metadata Viewer - You May Need It!",
+            description:
+                "View video file information, duration, and resolution directly in your browser.",
         },
     },
 ];

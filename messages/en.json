@@ -71,7 +71,8 @@
             "text": "Format and manage text",
             "developer": "Utilities for developers",
             "qr": "Create and scan QR codes",
-            "calculator": "Quick everyday calculations"
+            "calculator": "Quick everyday calculations",
+            "video": "View and manage video files"
         },
         "categoriesList": {
             "pdf": "PDF Tools",
@@ -79,7 +80,8 @@
             "text": "Text Tools",
             "developer": "Developer Tools",
             "qr": "QR Tools",
-            "calculator": "Calculators"
+            "calculator": "Calculators",
+            "video": "Video Tools"
         },
         "toolNames": {
             "word-counter": "Word Counter",
@@ -87,7 +89,8 @@
             "image-compressor": "Image Compressor",
             "pdf-merger": "PDF Merger",
             "qr-generator": "QR Code Generator",
-            "percentage-calculator": "Percentage Calculator"
+            "percentage-calculator": "Percentage Calculator",
+            "video-metadata-viewer": "Video Metadata Viewer"
         },
         "toolDescriptions": {
             "word-counter": "Count words, characters and paragraphs in your text.",
@@ -95,7 +98,8 @@
             "image-compressor": "Reduce image file size directly in your browser.",
             "pdf-merger": "Combine multiple PDF files into one document.",
             "qr-generator": "Create QR codes from text or links.",
-            "percentage-calculator": "Calculate percentages quickly and easily."
+            "percentage-calculator": "Calculate percentages quickly and easily.",
+            "video-metadata-viewer": "View video file information, duration, and resolution directly in your browser."
         }
     },
     "tools": {
@@ -206,6 +210,17 @@
             "decrease": "Decrease",
             "noChange": "No change",
             "reset": "Reset"
+        },
+        "videoMetadataViewer": {
+            "uploadDescription": "Select a video file to view its information.",
+            "chooseVideo": "Choose Video",
+            "fileName": "File Name",
+            "fileType": "File Type",
+            "fileSize": "File Size",
+            "duration": "Duration",
+            "resolution": "Resolution",
+            "unknown": "Unknown",
+            "clear": "Clear"
         }
     },
     "about": {
@@ -265,6 +280,10 @@
             "calculator": {
                 "title": "Calculators",
                 "description": "Make everyday calculations easier."
+            },
+            "video": {
+                "title": "Video Tools",
+                "description": "View and manage video files."
             }
         },
         "ctaTitle": "Find the tool you need",
