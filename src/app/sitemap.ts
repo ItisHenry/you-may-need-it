@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { tools } from "@/registry/tools";
 import { routing } from "@/i18n/routing";
 
-
+export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
     const siteUrl =
         process.env.NEXT_PUBLIC_SITE_URL ||
