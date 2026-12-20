@@ -90,7 +90,8 @@
             "pdf-merger": "Gộp tệp PDF",
             "qr-generator": "Tạo mã QR",
             "percentage-calculator": "Tính phần trăm",
-            "video-metadata-viewer": "Trình xem thông tin video"
+            "video-metadata-viewer": "Trình xem thông tin video",
+            "video-compressor": "Nén video"
         },
         "toolDescriptions": {
             "word-counter": "Đếm số từ, ký tự và đoạn văn trong nội dung.",
@@ -99,7 +100,8 @@
             "pdf-merger": "Kết hợp nhiều tệp PDF thành một tài liệu.",
             "qr-generator": "Tạo mã QR từ văn bản hoặc đường liên kết.",
             "percentage-calculator": "Tính toán phần trăm nhanh chóng và dễ dàng.",
-            "video-metadata-viewer": "Xem thông tin tệp video, thời lượng và độ phân giải trực tiếp trên trình duyệt."
+            "video-metadata-viewer": "Xem thông tin tệp video, thời lượng và độ phân giải trực tiếp trên trình duyệt.",
+            "video-compressor": "Giảm dung lượng video trực tiếp trên trình duyệt."
         }
     },
     "tools": {
@@ -221,6 +223,34 @@
             "resolution": "Độ phân giải",
             "unknown": "Không xác định",
             "clear": "Xóa"
+        },
+        "videoCompressor": {
+            "uploadDescription": "Chọn một tệp video để nén.",
+            "chooseVideo": "Chọn video",
+            "fileName": "Tên tệp",
+            "fileSize": "Dung lượng ban đầu",
+            "duration": "Thời lượng",
+            "resolution": "Độ phân giải",
+            "preset": "Chế độ nén",
+            "highQuality": "Chất lượng cao",
+            "balanced": "Cân bằng",
+            "smallSize": "Dung lượng nhỏ",
+            "original": "Độ phân giải gốc",
+            "1080p": "1080p",
+            "720p": "720p",
+            "480p": "480p",
+            "compress": "Nén video",
+            "compressing": "Đang nén...",
+            "loadingEngine": "Đang tải bộ xử lý nén...",
+            "preparing": "Đang chuẩn bị video...",
+            "completed": "Nén video hoàn tất!",
+            "compressionError": "Không thể nén video này. Hãy thử một tệp khác.",
+            "invalidFile": "Vui lòng chọn một tệp video hợp lệ.",
+            "fileTooLarge": "Video vượt quá giới hạn dung lượng 500 MB.",
+            "clear": "Xóa",
+            "result": "Kết quả nén",
+            "outputSize": "Dung lượng sau khi nén",
+            "download": "Tải video xuống"
         }
     },
     "about": {

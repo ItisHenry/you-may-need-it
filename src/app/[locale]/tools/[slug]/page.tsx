@@ -31,6 +31,7 @@ const toolTranslationKeys = {
     "qr-generator": "qr-generator",
     "percentage-calculator": "percentage-calculator",
     "video-metadata-viewer": "video-metadata-viewer",
+    "video-compressor": "video-compressor",
 } as const;
 
 type TranslatableToolSlug = keyof typeof toolTranslationKeys;

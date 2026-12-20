@@ -90,7 +90,8 @@
             "pdf-merger": "PDF Merger",
             "qr-generator": "QR Code Generator",
             "percentage-calculator": "Percentage Calculator",
-            "video-metadata-viewer": "Video Metadata Viewer"
+            "video-metadata-viewer": "Video Metadata Viewer",
+            "video-compressor": "Video Compressor"
         },
         "toolDescriptions": {
             "word-counter": "Count words, characters and paragraphs in your text.",
@@ -99,7 +100,8 @@
             "pdf-merger": "Combine multiple PDF files into one document.",
             "qr-generator": "Create QR codes from text or links.",
             "percentage-calculator": "Calculate percentages quickly and easily.",
-            "video-metadata-viewer": "View video file information, duration, and resolution directly in your browser."
+            "video-metadata-viewer": "View video file information, duration, and resolution directly in your browser.",
+            "video-compressor": "Compress video files directly in your browser."
         }
     },
     "tools": {
@@ -221,6 +223,34 @@
             "resolution": "Resolution",
             "unknown": "Unknown",
             "clear": "Clear"
+        },
+        "videoCompressor": {
+            "uploadDescription": "Select a video file to compress.",
+            "chooseVideo": "Choose Video",
+            "fileName": "File Name",
+            "fileSize": "Original File Size",
+            "duration": "Duration",
+            "resolution": "Resolution",
+            "preset": "Compression Preset",
+            "highQuality": "High Quality",
+            "balanced": "Balanced",
+            "smallSize": "Small Size",
+            "original": "Original Resolution",
+            "1080p": "1080p",
+            "720p": "720p",
+            "480p": "480p",
+            "compress": "Compress Video",
+            "compressing": "Compressing...",
+            "loadingEngine": "Loading compression engine...",
+            "preparing": "Preparing video...",
+            "completed": "Compression completed!",
+            "compressionError": "Unable to compress this video. Please try another file.",
+            "invalidFile": "Please select a valid video file.",
+            "fileTooLarge": "This video is larger than the 500 MB limit.",
+            "clear": "Clear",
+            "result": "Compression Result",
+            "outputSize": "Compressed File Size",
+            "download": "Download Video"
         }
     },
     "about": {

@@ -147,6 +147,29 @@ export const tools: readonly ToolDefinition[] = [
                 "View video file information, duration, and resolution directly in your browser.",
         },
     },
+    {
+        id: "video-compressor",
+        name: "Video Compressor",
+        slug: "video-compressor",
+        category: "video",
+        description: "Compress video files directly in your browser.",
+        keywords: [
+            "video",
+            "compress",
+            "compressor",
+            "reduce video size",
+            "video size",
+            "ffmpeg",
+        ],
+        icon: "🎞️",
+        processing: "client",
+        status: "active",
+        seo: {
+            title: "Video Compressor - You May Need It!",
+            description:
+                "Compress video files directly in your browser with adjustable quality and resolution.",
+        },
+    },
 ];
 
 export type Tool = (typeof tools)[number];

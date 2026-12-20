@@ -8,6 +8,7 @@ import PdfMerger from "./PdfMerger";
 import QRCodeGenerator from "./QRCodeGenerator";
 import PercentageCalculator from "./PercentageCalculator";
 import VideoMetadataViewer from "./VideoMetadataViewer";
+import VideoCompressor from "./VideoCompressor";
 
 type ToolSlug = Tool["slug"];
 
@@ -21,6 +22,7 @@ export const toolComponents: Partial<
     "qr-generator": QRCodeGenerator,
     "percentage-calculator": PercentageCalculator,
     "video-metadata-viewer": VideoMetadataViewer,
+    "video-compressor": VideoCompressor,
 };
 
 export function getToolComponent(slug: ToolSlug) {
