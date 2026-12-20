@@ -10,7 +10,7 @@ import {
 import { routing } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
 
-export const instant = false;
+
 
 type CategoryPageProps = {
     params: Promise<{
