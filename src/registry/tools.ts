@@ -25,6 +25,7 @@ type ToolDefinition = {
     category: ToolCategory;
     description: string;
     keywords: readonly string[];
+    relatedTools: readonly string[];
     icon: string;
     processing: ProcessingMode;
     status: ToolStatus;
@@ -42,6 +43,7 @@ export const tools: readonly ToolDefinition[] = [
         category: "text",
         description: "Count words, characters and lines in your text.",
         keywords: ["word", "counter", "text", "character", "count"],
+        relatedTools: [],
         icon: "📝",
         processing: "client",
         status: "active",
@@ -57,6 +59,7 @@ export const tools: readonly ToolDefinition[] = [
         category: "developer",
         description: "Format, validate and organize JSON data.",
         keywords: ["json", "formatter", "format", "validate", "developer"],
+        relatedTools: [],
         icon: "💻",
         processing: "client",
         status: "active",
@@ -72,6 +75,7 @@ export const tools: readonly ToolDefinition[] = [
         category: "image",
         description: "Compress images while maintaining good quality.",
         keywords: ["image", "compress", "compressor", "photo", "picture"],
+        relatedTools: [],
         icon: "🖼️",
         processing: "client",
         status: "active",
@@ -87,6 +91,7 @@ export const tools: readonly ToolDefinition[] = [
         category: "pdf",
         description: "Combine multiple PDF files into one document.",
         keywords: ["pdf", "merge", "merger", "combine", "document"],
+        relatedTools: [],
         icon: "📄",
         processing: "client",
         status: "active",
@@ -102,6 +107,7 @@ export const tools: readonly ToolDefinition[] = [
         category: "qr",
         description: "Generate QR codes from text or URLs.",
         keywords: ["qr", "code", "generator", "url", "scan"],
+        relatedTools: [],
         icon: "🔳",
         processing: "client",
         status: "active",
@@ -117,6 +123,7 @@ export const tools: readonly ToolDefinition[] = [
         category: "calculator",
         description: "Calculate percentages quickly and easily.",
         keywords: ["percentage", "calculator", "math", "percent"],
+        relatedTools: [],
         icon: "🧮",
         processing: "client",
         status: "active",
@@ -138,6 +145,7 @@ export const tools: readonly ToolDefinition[] = [
             "resolution",
             "file information",
         ],
+        relatedTools: ["video-compressor"],
         icon: "🎬",
         processing: "client",
         status: "active",
@@ -161,6 +169,7 @@ export const tools: readonly ToolDefinition[] = [
             "video size",
             "ffmpeg",
         ],
+        relatedTools: ["video-metadata-viewer"],
         icon: "🎞️",
         processing: "client",
         status: "active",

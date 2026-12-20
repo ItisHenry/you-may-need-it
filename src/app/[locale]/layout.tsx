@@ -23,6 +23,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    "https://itishenry.github.io/you-may-need-it/"
+  ),
+
   title: {
     default: "You May Need It! – Small Tools. Big Convenience.",
     template: "%s | You May Need It!",

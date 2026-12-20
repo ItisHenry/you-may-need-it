@@ -17,8 +17,10 @@
     "toolPage": {
         "home": "Home",
         "categoryTool": "{category} Tool",
+        "categoryDescription": "Explore the tools available in this category.",
         "howToUse": "How to use this tool",
         "howToUseDescription": "Enter your data in the workspace above and choose the action you want to perform.",
+        "youMayAlsoNeed": "You May Also Need",
         "backToTools": "Back to all tools",
         "comingSoon": "Coming Soon",
         "plannedDescription": "This tool is planned for a future release.",
@@ -94,14 +96,14 @@
             "video-compressor": "Video Compressor"
         },
         "toolDescriptions": {
-            "word-counter": "Count words, characters and paragraphs in your text.",
-            "json-formatter": "Format, validate and minify JSON data.",
-            "image-compressor": "Reduce image file size directly in your browser.",
-            "pdf-merger": "Combine multiple PDF files into one document.",
-            "qr-generator": "Create QR codes from text or links.",
-            "percentage-calculator": "Calculate percentages quickly and easily.",
-            "video-metadata-viewer": "View video file information, duration, and resolution directly in your browser.",
-            "video-compressor": "Compress video files directly in your browser."
+            "word-counter": "Free online word counter to count words, characters, sentences and paragraphs in your text.",
+            "json-formatter": "Format, validate and minify JSON online with a simple and easy-to-use JSON formatter.",
+            "image-compressor": "Compress images online to reduce file size while maintaining good image quality. Works directly in your browser.",
+            "pdf-merger": "Merge multiple PDF files into one document quickly and easily with this free online PDF merger.",
+            "qr-generator": "Create free QR codes online from text, URLs and other information in seconds.",
+            "percentage-calculator": "Calculate percentages online quickly and easily with this free percentage calculator.",
+            "video-metadata-viewer": "View video file information online, including duration, resolution, frame rate and file size.",
+            "video-compressor": "Compress videos online to reduce file size directly in your browser. Simple and convenient video compression."
         }
     },
     "tools": {

@@ -17,8 +17,10 @@
     "toolPage": {
         "home": "Trang chủ",
         "categoryTool": "Công cụ {category}",
+        "categoryDescription": "Khám phá các công cụ có trong danh mục này.",
         "howToUse": "Hướng dẫn sử dụng",
         "howToUseDescription": "Nhập dữ liệu vào khu vực phía trên và chọn thao tác bạn muốn thực hiện.",
+        "youMayAlsoNeed": "Bạn cũng có thể cần",
         "backToTools": "Quay lại tất cả công cụ",
         "comingSoon": "Sắp ra mắt",
         "plannedDescription": "Công cụ này đang được lên kế hoạch phát triển.",
@@ -94,14 +96,14 @@
             "video-compressor": "Nén video"
         },
         "toolDescriptions": {
-            "word-counter": "Đếm số từ, ký tự và đoạn văn trong nội dung.",
-            "json-formatter": "Định dạng, kiểm tra và thu gọn dữ liệu JSON.",
-            "image-compressor": "Giảm dung lượng hình ảnh ngay trên trình duyệt.",
-            "pdf-merger": "Kết hợp nhiều tệp PDF thành một tài liệu.",
-            "qr-generator": "Tạo mã QR từ văn bản hoặc đường liên kết.",
-            "percentage-calculator": "Tính toán phần trăm nhanh chóng và dễ dàng.",
-            "video-metadata-viewer": "Xem thông tin tệp video, thời lượng và độ phân giải trực tiếp trên trình duyệt.",
-            "video-compressor": "Giảm dung lượng video trực tiếp trên trình duyệt."
+            "word-counter": "Công cụ đếm từ online miễn phí, giúp đếm số từ, ký tự, câu và đoạn văn trong văn bản.",
+            "json-formatter": "Công cụ định dạng JSON online, giúp làm đẹp, kiểm tra tính hợp lệ và thu gọn dữ liệu JSON.",
+            "image-compressor": "Công cụ nén ảnh online miễn phí, giúp giảm dung lượng hình ảnh mà vẫn duy trì chất lượng tốt.",
+            "pdf-merger": "Gộp nhiều tệp PDF thành một tài liệu duy nhất nhanh chóng và dễ dàng với công cụ gộp PDF online.",
+            "qr-generator": "Tạo mã QR miễn phí online từ văn bản, URL và các đường liên kết chỉ trong vài giây.",
+            "percentage-calculator": "Công cụ tính phần trăm online miễn phí, giúp tính toán tỷ lệ phần trăm nhanh chóng và chính xác.",
+            "video-metadata-viewer": "Xem thông tin video online bao gồm thời lượng, độ phân giải, tốc độ khung hình và dung lượng tệp.",
+            "video-compressor": "Công cụ nén video online miễn phí, giúp giảm dung lượng video trực tiếp trên trình duyệt."
         }
     },
     "tools": {

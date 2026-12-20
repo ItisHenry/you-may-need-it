@@ -164,11 +164,35 @@ async function ToolDetails({ params }: ToolPageProps) {
         );
     }
 
+    const relatedTools = tool.relatedTools.flatMap((relatedSlug) => {
+        const relatedTool = getToolBySlug(relatedSlug);
+
+        if (!relatedTool || relatedTool.status !== "active") {
+            return [];
+        }
+
+        const relatedKey = relatedTool.slug as TranslatableToolSlug;
+
+        return [
+            {
+                slug: relatedTool.slug,
+                icon: relatedTool.icon,
+                title: toolTranslationKeys[relatedKey]
+                    ? t(`toolNames.${toolTranslationKeys[relatedKey]}`)
+                    : relatedTool.name,
+                description: toolTranslationKeys[relatedKey]
+                    ? t(`toolDescriptions.${toolTranslationKeys[relatedKey]}`)
+                    : relatedTool.description,
+            },
+        ];
+    });
+
     return (
         <ToolLayout
             title={title}
             description={description}
             category={category}
+            relatedTools={relatedTools}
         >
             {workspace}
         </ToolLayout>

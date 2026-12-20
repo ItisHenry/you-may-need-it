@@ -1,13 +1,20 @@
-
 import type { ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+
+type RelatedTool = {
+    slug: string;
+    icon: string;
+    title: string;
+    description: string;
+};
 
 type ToolLayoutProps = {
     title: string;
     description: string;
     category: string;
     children: ReactNode;
+    relatedTools?: RelatedTool[];
 };
 
 export default function ToolLayout({
@@ -15,6 +22,7 @@ export default function ToolLayout({
     description,
     category,
     children,
+    relatedTools = [],
 }: ToolLayoutProps) {
     const t = useTranslations("toolPage");
 
@@ -72,6 +80,37 @@ export default function ToolLayout({
                         {t("howToUseDescription")}
                     </p>
                 </section>
+
+                {/* You May Also Need */}
+                {relatedTools.length > 0 && (
+                    <section className="mt-8">
+                        <h2 className="text-xl font-bold">
+                            {t("youMayAlsoNeed")}
+                        </h2>
+
+                        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                            {relatedTools.map((relatedTool) => (
+                                <Link
+                                    key={relatedTool.slug}
+                                    href={`/tools/${relatedTool.slug}`}
+                                    className="rounded-xl border border-slate-200 bg-white p-5 transition hover:border-blue-400 hover:shadow-md dark:border-slate-700 dark:bg-slate-900 dark:hover:border-blue-500"
+                                >
+                                    <div className="text-3xl">
+                                        {relatedTool.icon}
+                                    </div>
+
+                                    <h3 className="mt-3 font-semibold">
+                                        {relatedTool.title}
+                                    </h3>
+
+                                    <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">
+                                        {relatedTool.description}
+                                    </p>
+                                </Link>
+                            ))}
+                        </div>
+                    </section>
+                )}
 
                 {/* Footer Navigation */}
                 <div className="mt-8">
