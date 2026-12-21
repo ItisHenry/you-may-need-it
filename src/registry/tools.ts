@@ -1,4 +1,17 @@
 
+import type { LucideIcon } from "lucide-react";
+import {
+    FileText,
+    Code2,
+    Image,
+    Files,
+    QrCode,
+    Calculator,
+    Clapperboard,
+    Film,
+    RefreshCw,
+} from "lucide-react";
+
 export type ToolCategory =
     | "pdf"
     | "image"
@@ -26,7 +39,7 @@ type ToolDefinition = {
     description: string;
     keywords: readonly string[];
     relatedTools: readonly string[];
-    icon: string;
+    icon: LucideIcon;
     processing: ProcessingMode;
     status: ToolStatus;
     seo: {
@@ -44,7 +57,7 @@ export const tools: readonly ToolDefinition[] = [
         description: "Count words, characters and lines in your text.",
         keywords: ["word", "counter", "text", "character", "count"],
         relatedTools: [],
-        icon: "📝",
+        icon: FileText,
         processing: "client",
         status: "active",
         seo: {
@@ -60,7 +73,7 @@ export const tools: readonly ToolDefinition[] = [
         description: "Format, validate and organize JSON data.",
         keywords: ["json", "formatter", "format", "validate", "developer"],
         relatedTools: [],
-        icon: "💻",
+        icon: Code2,
         processing: "client",
         status: "active",
         seo: {
@@ -76,7 +89,7 @@ export const tools: readonly ToolDefinition[] = [
         description: "Compress images while maintaining good quality.",
         keywords: ["image", "compress", "compressor", "photo", "picture"],
         relatedTools: [],
-        icon: "🖼️",
+        icon: Image,
         processing: "client",
         status: "active",
         seo: {
@@ -92,7 +105,7 @@ export const tools: readonly ToolDefinition[] = [
         description: "Combine multiple PDF files into one document.",
         keywords: ["pdf", "merge", "merger", "combine", "document"],
         relatedTools: [],
-        icon: "📄",
+        icon: Files,
         processing: "client",
         status: "active",
         seo: {
@@ -108,7 +121,7 @@ export const tools: readonly ToolDefinition[] = [
         description: "Generate QR codes from text or URLs.",
         keywords: ["qr", "code", "generator", "url", "scan"],
         relatedTools: [],
-        icon: "🔳",
+        icon: QrCode,
         processing: "client",
         status: "active",
         seo: {
@@ -124,7 +137,7 @@ export const tools: readonly ToolDefinition[] = [
         description: "Calculate percentages quickly and easily.",
         keywords: ["percentage", "calculator", "math", "percent"],
         relatedTools: [],
-        icon: "🧮",
+        icon: Calculator,
         processing: "client",
         status: "active",
         seo: {
@@ -146,7 +159,7 @@ export const tools: readonly ToolDefinition[] = [
             "file information",
         ],
         relatedTools: ["video-compressor"],
-        icon: "🎬",
+        icon: Clapperboard,
         processing: "client",
         status: "active",
         seo: {
@@ -170,7 +183,7 @@ export const tools: readonly ToolDefinition[] = [
             "ffmpeg",
         ],
         relatedTools: ["video-metadata-viewer"],
-        icon: "🎞️",
+        icon: Film,
         processing: "client",
         status: "active",
         seo: {
@@ -198,7 +211,7 @@ export const tools: readonly ToolDefinition[] = [
             "video-compressor",
             "video-metadata-viewer",
         ],
-        icon: "🔄",
+        icon: RefreshCw,
         processing: "client",
         status: "active",
         seo: {

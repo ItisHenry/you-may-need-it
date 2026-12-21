@@ -6,6 +6,16 @@ import { useRouter } from "@/i18n/navigation";
 import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { tools } from "@/registry/tools";
+import {
+  FileText,
+  Image,
+  Type,
+  Code2,
+  QrCode,
+  Calculator,
+  Video,
+  Search,
+} from "lucide-react";
 
 function normalizeText(text: string) {
   return text
@@ -25,13 +35,13 @@ function matchesSearch(text: string, keyword: string) {
   );
 }
 const categories = [
-  { icon: "📄", id: "pdf" },
-  { icon: "🖼️", id: "image" },
-  { icon: "📝", id: "text" },
-  { icon: "💻", id: "developer" },
-  { icon: "🔳", id: "qr" },
-  { icon: "🧮", id: "calculator" },
-  { icon: "🎬", id: "video" },
+  { icon: FileText, id: "pdf" },
+  { icon: Image, id: "image" },
+  { icon: Type, id: "text" },
+  { icon: Code2, id: "developer" },
+  { icon: QrCode, id: "qr" },
+  { icon: Calculator, id: "calculator" },
+  { icon: Video, id: "video" },
 ] as const;
 
 export default function Home() {
@@ -190,7 +200,12 @@ export default function Home() {
         {/* Search */}
         <div className="mx-auto mt-10 flex max-w-xl items-center rounded-xl border border-slate-200 bg-white px-4 py-3 shadow-sm dark:border-slate-700 dark:bg-slate-900">
           <span className="mr-3" aria-hidden="true">
-            🔍
+            <Search
+              size={20}
+              strokeWidth={2}
+              className="shrink-0 text-slate-400"
+              aria-hidden="true"
+            />
           </span>
 
           <input
@@ -229,7 +244,9 @@ export default function Home() {
                   : "hover:bg-slate-100 dark:hover:bg-slate-800"
                   }`}
               >
-                <span className="text-xl">{tool.icon}</span>
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-blue-600 dark:bg-blue-950 dark:text-blue-400">
+                  <tool.icon size={20} strokeWidth={1.8} aria-hidden="true" />
+                </div>
 
                 <div className="min-w-0 flex-1">
                   <p className="truncate text-sm font-semibold text-slate-900 dark:text-white">
@@ -266,7 +283,9 @@ export default function Home() {
                   className="block rounded-xl border border-slate-200 bg-white p-5 text-slate-900 transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-slate-700"
                 >
                   <div className="flex items-center gap-3">
-                    <span className="text-2xl">{tool.icon}</span>
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-blue-600 dark:bg-blue-950 dark:text-blue-400">
+                      <tool.icon size={22} strokeWidth={1.8} aria-hidden="true" />
+                    </div>
 
                     <h3 className="font-bold text-slate-900 dark:text-white">
                       {getToolName(tool.slug, tool.name)}
@@ -353,7 +372,13 @@ export default function Home() {
                 href={`/tools/category/${category.id}`}
                 className="block rounded-2xl border border-slate-200 bg-white p-6 text-slate-900 transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-slate-700"
               >
-                <div className="text-3xl">{category.icon}</div>
+                <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-blue-100 text-blue-600 dark:bg-blue-950 dark:text-blue-400">
+                  <category.icon
+                    size={26}
+                    strokeWidth={1.8}
+                    aria-hidden="true"
+                  />
+                </div>
 
                 <h3 className="mt-4 font-bold text-slate-900 dark:text-white">
                   {t(`categoriesList.${category.id}`)}

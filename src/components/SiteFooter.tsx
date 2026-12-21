@@ -1,6 +1,7 @@
 
 import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
+import Image from "next/image";
 
 export default function SiteFooter() {
     const t = useTranslations("footer");
@@ -9,8 +10,22 @@ export default function SiteFooter() {
         <footer className="mt-auto border-t border-slate-200 bg-white text-slate-900 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100">
             <div className="mx-auto grid max-w-6xl gap-8 px-6 py-10 sm:grid-cols-2">
                 <div>
-                    <Link href="/" className="text-lg font-bold">
-                        You May Need It<span className="text-blue-600">!</span>
+                    <Link href="/" className="inline-flex items-center">
+                        <Image
+                            src="/logo/logo-ngang-mau.svg"
+                            alt="You May Need It!"
+                            width={222}
+                            height={48}
+                            className="h-auto w-[180px] dark:hidden"
+                        />
+
+                        <Image
+                            src="/logo/logo-ngang-trang.svg"
+                            alt="You May Need It!"
+                            width={222}
+                            height={48}
+                            className="hidden h-auto w-[180px] dark:block"
+                        />
                     </Link>
 
                     <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">

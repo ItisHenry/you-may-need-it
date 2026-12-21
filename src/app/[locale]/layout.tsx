@@ -1,6 +1,7 @@
 
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import localFont from "next/font/local";
+import { Geist_Mono } from "next/font/google";
 import * as rootParams from "next/root-params";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
@@ -12,9 +13,11 @@ import SiteFooter from "@/components/SiteFooter";
 import { routing } from "@/i18n/routing";
 import Script from "next/script";
 
-const geistSans = Geist({
+const jakartaSans = localFont({
+  src: "../fonts/PlusJakartaSans.ttf",
   variable: "--font-geist-sans",
-  subsets: ["latin"],
+  display: "swap",
+  weight: "400",
 });
 
 const geistMono = Geist_Mono({
@@ -34,6 +37,42 @@ export const metadata: Metadata = {
   description:
     "Free online tools for everyday tasks. Count words, format JSON, compress images, merge PDFs, generate QR codes and calculate percentages.",
   applicationName: "You May Need It!",
+
+  icons: {
+    icon: [
+      {
+        url: "/favicon.ico",
+        type: "image/x-icon",
+      },
+      {
+        url: "/favicon.svg",
+        type: "image/svg+xml",
+      },
+      {
+        url: "/favicon-16.png",
+        sizes: "16x16",
+        type: "image/png",
+      },
+      {
+        url: "/favicon-32.png",
+        sizes: "32x32",
+        type: "image/png",
+      },
+      {
+        url: "/favicon-48.png",
+        sizes: "48x48",
+        type: "image/png",
+      },
+    ],
+    apple: [
+      {
+        url: "/apple-touch-icon.png",
+        sizes: "180x180",
+        type: "image/png",
+      },
+    ],
+  },
+  manifest: "/site.webmanifest",
   keywords: [
     "free online tools",
     "word counter",
@@ -49,6 +88,14 @@ export const metadata: Metadata = {
       "Small Tools. Big Convenience. Discover free tools that make everyday tasks easier.",
     siteName: "You May Need It!",
     type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "You May Need It! – Small Tools. Big Convenience.",
+      },
+    ],
   },
   twitter: {
     card: "summary",
@@ -80,7 +127,7 @@ export default async function RootLayout({
   return (
     <html
       lang={locale}
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${jakartaSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
         <NextIntlClientProvider messages={messages}>

@@ -1,10 +1,11 @@
 import type { ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import type { LucideIcon } from "lucide-react";
 
 type RelatedTool = {
     slug: string;
-    icon: string;
+    icon: LucideIcon;
     title: string;
     description: string;
 };
@@ -95,8 +96,12 @@ export default function ToolLayout({
                                     href={`/tools/${relatedTool.slug}`}
                                     className="rounded-xl border border-slate-200 bg-white p-5 transition hover:border-blue-400 hover:shadow-md dark:border-slate-700 dark:bg-slate-900 dark:hover:border-blue-500"
                                 >
-                                    <div className="text-3xl">
-                                        {relatedTool.icon}
+                                    <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-blue-100 text-blue-600 dark:bg-blue-950 dark:text-blue-400">
+                                        <relatedTool.icon
+                                            size={26}
+                                            strokeWidth={1.8}
+                                            aria-hidden="true"
+                                        />
                                     </div>
 
                                     <h3 className="mt-3 font-semibold">

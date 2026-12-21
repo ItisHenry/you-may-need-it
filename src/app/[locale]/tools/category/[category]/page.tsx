@@ -153,8 +153,12 @@ export default async function CategoryPage({
                                 href={`/tools/${tool.slug}`}
                                 className="rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900"
                             >
-                                <div className="text-3xl">
-                                    {tool.icon}
+                                <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-blue-100 text-blue-600 dark:bg-blue-950 dark:text-blue-400">
+                                    <tool.icon
+                                        size={26}
+                                        strokeWidth={1.8}
+                                        aria-hidden="true"
+                                    />
                                 </div>
 
                                 <h2 className="mt-4 text-xl font-bold">
