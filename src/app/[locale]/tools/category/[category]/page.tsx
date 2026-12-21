@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
+import { Suspense } from "react";
 
 import {
     getToolsByCategory,
@@ -79,7 +80,7 @@ export async function generateMetadata({
         },
     };
 }
-export default async function CategoryPage({
+async function CategoryPageContent({
     params,
 }: CategoryPageProps) {
     const { locale, category } = await params;
@@ -190,5 +191,22 @@ export default async function CategoryPage({
 
             </div>
         </main>
+    );
+}
+export default function CategoryPage({
+    params,
+}: CategoryPageProps) {
+    return (
+        <Suspense
+            fallback={
+                <main className="min-h-screen px-4 py-8">
+                    <p className="text-slate-500">
+                        Loading...
+                    </p>
+                </main>
+            }
+        >
+            <CategoryPageContent params={params} />
+        </Suspense>
     );
 }

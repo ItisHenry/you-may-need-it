@@ -10,6 +10,7 @@ import PercentageCalculator from "./PercentageCalculator";
 import VideoMetadataViewer from "./VideoMetadataViewer";
 import VideoCompressor from "./VideoCompressor";
 import VideoConverter from "./VideoConverter";
+import YouTubePreview from "./YouTubePreview";
 
 type ToolSlug = Tool["slug"];
 
@@ -25,6 +26,7 @@ export const toolComponents: Partial<
     "video-metadata-viewer": VideoMetadataViewer,
     "video-compressor": VideoCompressor,
     "video-converter": VideoConverter,
+    "youtube-preview": YouTubePreview,
 };
 
 export function getToolComponent(slug: ToolSlug) {

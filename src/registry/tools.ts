@@ -10,6 +10,7 @@ import {
     Clapperboard,
     Film,
     RefreshCw,
+    Video,
 } from "lucide-react";
 
 export type ToolCategory =
@@ -220,8 +221,33 @@ export const tools: readonly ToolDefinition[] = [
                 "Convert video files to MP4 or extract audio to MP3 directly in your browser.",
         },
     },
+    {
+        id: "youtube-preview",
+        name: "YouTube Video Preview",
+        slug: "youtube-preview",
+        category: "video",
+        description: "Preview YouTube videos and view their information.",
+        keywords: [
+            "youtube",
+            "video",
+            "url",
+            "preview",
+            "video information",
+        ],
+        relatedTools: [
+            "video-converter",
+            "video-metadata-viewer",
+        ],
+        icon: Video,
+        processing: "client",
+        status: "active",
+        seo: {
+            title: "YouTube Video Preview - You May Need It!",
+            description:
+                "Preview YouTube videos and view video information directly in your browser.",
+        },
+    },
 ];
-
 export type Tool = (typeof tools)[number];
 
 export function getToolBySlug(slug: string) {

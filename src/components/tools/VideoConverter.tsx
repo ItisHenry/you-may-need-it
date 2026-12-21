@@ -21,6 +21,8 @@ export default function VideoConverter() {
     const [outputSize, setOutputSize] = useState(0);
 
     const inputRef = useRef<HTMLInputElement>(null);
+    const [youtubeUrl, setYoutubeUrl] = useState("");
+    const [youtubeId, setYoutubeId] = useState("");
     const ffmpegRef = useRef<FFmpeg | null>(null);
 
     useEffect(() => {
@@ -30,6 +32,42 @@ export default function VideoConverter() {
         };
     }, [videoUrl, outputUrl]);
 
+    function analyzeYouTubeUrl() {
+        setError("");
+        setYoutubeId("");
+
+        const trimmedUrl = youtubeUrl.trim();
+
+        try {
+            const url = new URL(trimmedUrl);
+            let videoId = "";
+
+            if (url.hostname === "youtu.be") {
+                videoId = url.pathname.slice(1).split("/")[0];
+            } else if (
+                url.hostname === "youtube.com" ||
+                url.hostname === "www.youtube.com" ||
+                url.hostname === "m.youtube.com"
+            ) {
+                if (url.pathname === "/watch") {
+                    videoId = url.searchParams.get("v") || "";
+                } else if (url.pathname.startsWith("/embed/")) {
+                    videoId = url.pathname.split("/")[2] || "";
+                } else if (url.pathname.startsWith("/shorts/")) {
+                    videoId = url.pathname.split("/")[2] || "";
+                }
+            }
+
+            if (!/^[a-zA-Z0-9_-]{11}$/.test(videoId)) {
+                setError(t("invalidUrl"));
+                return;
+            }
+
+            setYoutubeId(videoId);
+        } catch {
+            setError(t("invalidUrl"));
+        }
+    }
     function handleFile(selectedFile?: File) {
         if (!selectedFile) return;
 
@@ -213,6 +251,61 @@ export default function VideoConverter() {
 
     return (
         <section className="space-y-6 text-slate-900 dark:text-slate-100">
+            {/* YouTube URL Preview */}
+            <div className="space-y-4 rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+
+                <div>
+                    <label className="mb-2 block font-semibold">
+                        {t("youtubeUrl")}
+                    </label>
+
+                    <div className="flex flex-col gap-3 sm:flex-row">
+                        <input
+                            type="url"
+                            value={youtubeUrl}
+                            onChange={(event) => {
+                                setYoutubeUrl(event.target.value);
+                                setYoutubeId("");
+                                setError("");
+                            }}
+                            placeholder={t("urlPlaceholder")}
+                            className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white p-3 text-slate-900 outline-none focus:border-blue-500 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                        />
+
+                        <button
+                            type="button"
+                            onClick={analyzeYouTubeUrl}
+                            className="rounded-lg bg-blue-600 px-5 py-3 font-medium text-white transition hover:bg-blue-700"
+                        >
+                            {t("analyze")}
+                        </button>
+                    </div>
+                </div>
+
+                {youtubeId && (
+                    <div className="space-y-3">
+                        <h3 className="font-semibold">
+                            {t("preview")}
+                        </h3>
+
+                        <div className="aspect-video overflow-hidden rounded-xl bg-black">
+                            <iframe
+                                src={`https://www.youtube-nocookie.com/embed/${youtubeId}`}
+                                title="YouTube video preview"
+                                className="h-full w-full"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowFullScreen
+                                referrerPolicy="strict-origin-when-cross-origin"
+                            />
+                        </div>
+
+                        <p className="text-sm text-slate-500 dark:text-slate-400">
+                            {t("sourceNotice")}
+                        </p>
+                    </div>
+                )}
+
+            </div>
 
             {/* Upload */}
             <div className="rounded-xl border-2 border-dashed border-slate-300 bg-white p-8 text-center dark:border-slate-700 dark:bg-slate-900">

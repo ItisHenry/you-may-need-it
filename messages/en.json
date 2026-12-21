@@ -94,7 +94,8 @@
             "percentage-calculator": "Percentage Calculator",
             "video-metadata-viewer": "Video Metadata Viewer",
             "video-compressor": "Video Compressor",
-            "video-converter": "Video Converter"
+            "video-converter": "Video Converter",
+            "youtube-preview": "YouTube Video Preview"
         },
         "toolDescriptions": {
             "word-counter": "Free online word counter to count words, characters, sentences and paragraphs in your text.",
@@ -105,7 +106,8 @@
             "percentage-calculator": "Calculate percentages online quickly and easily with this free percentage calculator.",
             "video-metadata-viewer": "View video file information online, including duration, resolution, frame rate and file size.",
             "video-compressor": "Compress videos online to reduce file size directly in your browser. Simple and convenient video compression.",
-            "video-converter": "Convert videos online to different formats directly in your browser. Simple and convenient video conversion."
+            "video-converter": "Convert videos online to different formats directly in your browser. Simple and convenient video conversion.",
+            "youtube-preview": "Preview YouTube videos directly in your browser."
         }
     },
     "tools": {
@@ -258,6 +260,14 @@
         },
         "videoConverter": {
             "uploadDescription": "Upload a video to convert it to MP4 or extract audio as MP3.",
+            "youtubeUrl": "YouTube Video URL",
+            "urlPlaceholder": "Paste a YouTube video URL here...",
+            "analyze": "Analyze Video",
+            "preview": "Video Preview",
+            "videoInfo": "Video Information",
+            "invalidUrl": "Please enter a valid YouTube URL.",
+            "previewUnavailable": "This video cannot be previewed. It may be private or unavailable.",
+            "sourceNotice": "YouTube links can be previewed. MP4 and MP3 downloads are available for video or audio files you have permission to download and convert.",
             "chooseVideo": "Choose Video",
             "fileName": "File Name",
             "fileSize": "File Size",
@@ -276,6 +286,13 @@
             "result": "Conversion Result",
             "outputSize": "Output Size",
             "download": "Download"
+        },
+        "youtubePreview": {
+            "youtubeUrl": "YouTube Video URL",
+            "urlPlaceholder": "Paste a YouTube video URL here...",
+            "analyze": "Analyze Video",
+            "preview": "Video Preview",
+            "invalidUrl": "Please enter a valid YouTube URL."
         }
     },
     "about": {
