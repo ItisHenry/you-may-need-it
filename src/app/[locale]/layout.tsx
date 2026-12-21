@@ -41,38 +41,38 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: "/favicon.ico",
+        url: `${process.env.NEXT_PUBLIC_BASE_PATH}/favicon.ico`,
         type: "image/x-icon",
       },
       {
-        url: "/favicon.svg",
+        url: `${process.env.NEXT_PUBLIC_BASE_PATH}/favicon.svg`,
         type: "image/svg+xml",
       },
       {
-        url: "/favicon-16.png",
+        url: `${process.env.NEXT_PUBLIC_BASE_PATH}/favicon-16.png`,
         sizes: "16x16",
         type: "image/png",
       },
       {
-        url: "/favicon-32.png",
+        url: `${process.env.NEXT_PUBLIC_BASE_PATH}/favicon-32.png`,
         sizes: "32x32",
         type: "image/png",
       },
       {
-        url: "/favicon-48.png",
+        url: `${process.env.NEXT_PUBLIC_BASE_PATH}/favicon-48.png`,
         sizes: "48x48",
         type: "image/png",
       },
     ],
     apple: [
       {
-        url: "/apple-touch-icon.png",
+        url: `${process.env.NEXT_PUBLIC_BASE_PATH}/apple-touch-icon.png`,
         sizes: "180x180",
         type: "image/png",
       },
     ],
   },
-  manifest: "/site.webmanifest",
+  manifest: `${process.env.NEXT_PUBLIC_BASE_PATH}/site.webmanifest`,
   keywords: [
     "free online tools",
     "word counter",
