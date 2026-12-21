@@ -12,7 +12,7 @@ export default function SiteFooter() {
                 <div>
                     <Link href="/" className="inline-flex items-center">
                         <Image
-                            src="/logo/logo-ngang-mau.svg"
+                            src={`${process.env.NEXT_PUBLIC_BASE_PATH}/logo/logo-ngang-mau.svg`}
                             alt="You May Need It!"
                             width={222}
                             height={48}
@@ -20,7 +20,7 @@ export default function SiteFooter() {
                         />
 
                         <Image
-                            src="/logo/logo-ngang-trang.svg"
+                            src={`${process.env.NEXT_PUBLIC_BASE_PATH}/logo/logo-ngang-trang.svg`}
                             alt="You May Need It!"
                             width={222}
                             height={48}

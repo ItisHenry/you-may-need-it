@@ -13,7 +13,7 @@ export default function SiteHeader() {
                 <Link href="/" className="flex items-center">
                     {/* Logo dành cho Light Mode */}
                     <Image
-                        src="/logo/logo-ngang-mau.svg"
+                        src={`${process.env.NEXT_PUBLIC_BASE_PATH}/logo/logo-ngang-mau.svg`}
                         alt="You May Need It!"
                         width={222}
                         height={48}
@@ -23,7 +23,7 @@ export default function SiteHeader() {
 
                     {/* Logo dành cho Dark Mode */}
                     <Image
-                        src="/logo/logo-ngang-trang.svg"
+                        src={`${process.env.NEXT_PUBLIC_BASE_PATH}/logo/logo-ngang-trang.svg`}
                         alt="You May Need It!"
                         width={222}
                         height={48}
