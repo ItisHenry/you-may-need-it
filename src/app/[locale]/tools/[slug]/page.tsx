@@ -32,6 +32,7 @@ const toolTranslationKeys = {
     "percentage-calculator": "percentage-calculator",
     "video-metadata-viewer": "video-metadata-viewer",
     "video-compressor": "video-compressor",
+    "video-converter": "video-converter",
 } as const;
 
 type TranslatableToolSlug = keyof typeof toolTranslationKeys;

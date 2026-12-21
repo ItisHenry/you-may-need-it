@@ -93,7 +93,8 @@
             "qr-generator": "Tạo mã QR",
             "percentage-calculator": "Tính phần trăm",
             "video-metadata-viewer": "Trình xem thông tin video",
-            "video-compressor": "Nén video"
+            "video-compressor": "Nén video",
+            "video-converter": "Chuyển đổi video"
         },
         "toolDescriptions": {
             "word-counter": "Công cụ đếm từ online miễn phí, giúp đếm số từ, ký tự, câu và đoạn văn trong văn bản.",
@@ -103,7 +104,8 @@
             "qr-generator": "Tạo mã QR miễn phí online từ văn bản, URL và các đường liên kết chỉ trong vài giây.",
             "percentage-calculator": "Công cụ tính phần trăm online miễn phí, giúp tính toán tỷ lệ phần trăm nhanh chóng và chính xác.",
             "video-metadata-viewer": "Xem thông tin video online bao gồm thời lượng, độ phân giải, tốc độ khung hình và dung lượng tệp.",
-            "video-compressor": "Công cụ nén video online miễn phí, giúp giảm dung lượng video trực tiếp trên trình duyệt."
+            "video-compressor": "Công cụ nén video online miễn phí, giúp giảm dung lượng video trực tiếp trên trình duyệt.",
+            "video-converter": "Chuyển đổi video sang MP4 hoặc trích xuất âm thanh thành MP3 trực tiếp trên trình duyệt."
         }
     },
     "tools": {
@@ -253,6 +255,27 @@
             "result": "Kết quả nén",
             "outputSize": "Dung lượng sau khi nén",
             "download": "Tải video xuống"
+        },
+        "videoConverter": {
+            "uploadDescription": "Tải video lên để chuyển sang MP4 hoặc trích xuất âm thanh thành MP3.",
+            "chooseVideo": "Chọn video",
+            "fileName": "Tên tệp",
+            "fileSize": "Dung lượng tệp",
+            "outputFormat": "Định dạng đầu ra",
+            "mp4": "Video MP4",
+            "mp3": "Âm thanh MP3",
+            "convert": "Chuyển đổi",
+            "converting": "Đang chuyển đổi...",
+            "loadingEngine": "Đang tải bộ xử lý...",
+            "preparing": "Đang chuẩn bị video...",
+            "completed": "Chuyển đổi thành công!",
+            "conversionError": "Không thể chuyển đổi tệp này. Vui lòng thử video khác.",
+            "invalidFile": "Vui lòng chọn một tệp video hợp lệ.",
+            "fileTooLarge": "Dung lượng tệp không được vượt quá 500 MB.",
+            "clear": "Xóa",
+            "result": "Kết quả chuyển đổi",
+            "outputSize": "Dung lượng đầu ra",
+            "download": "Tải xuống"
         }
     },
     "about": {

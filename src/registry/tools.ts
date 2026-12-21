@@ -179,6 +179,34 @@ export const tools: readonly ToolDefinition[] = [
                 "Compress video files directly in your browser with adjustable quality and resolution.",
         },
     },
+    {
+        id: "video-converter",
+        name: "Video Converter",
+        slug: "video-converter",
+        category: "video",
+        description: "Convert video files to MP4 or extract audio to MP3.",
+        keywords: [
+            "video",
+            "converter",
+            "convert video",
+            "mp4",
+            "mp3",
+            "audio converter",
+            "video format",
+        ],
+        relatedTools: [
+            "video-compressor",
+            "video-metadata-viewer",
+        ],
+        icon: "🔄",
+        processing: "client",
+        status: "active",
+        seo: {
+            title: "Video Converter - You May Need It!",
+            description:
+                "Convert video files to MP4 or extract audio to MP3 directly in your browser.",
+        },
+    },
 ];
 
 export type Tool = (typeof tools)[number];

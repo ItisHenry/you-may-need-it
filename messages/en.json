@@ -93,7 +93,8 @@
             "qr-generator": "QR Code Generator",
             "percentage-calculator": "Percentage Calculator",
             "video-metadata-viewer": "Video Metadata Viewer",
-            "video-compressor": "Video Compressor"
+            "video-compressor": "Video Compressor",
+            "video-converter": "Video Converter"
         },
         "toolDescriptions": {
             "word-counter": "Free online word counter to count words, characters, sentences and paragraphs in your text.",
@@ -103,7 +104,8 @@
             "qr-generator": "Create free QR codes online from text, URLs and other information in seconds.",
             "percentage-calculator": "Calculate percentages online quickly and easily with this free percentage calculator.",
             "video-metadata-viewer": "View video file information online, including duration, resolution, frame rate and file size.",
-            "video-compressor": "Compress videos online to reduce file size directly in your browser. Simple and convenient video compression."
+            "video-compressor": "Compress videos online to reduce file size directly in your browser. Simple and convenient video compression.",
+            "video-converter": "Convert videos online to different formats directly in your browser. Simple and convenient video conversion."
         }
     },
     "tools": {
@@ -253,6 +255,27 @@
             "result": "Compression Result",
             "outputSize": "Compressed File Size",
             "download": "Download Video"
+        },
+        "videoConverter": {
+            "uploadDescription": "Upload a video to convert it to MP4 or extract audio as MP3.",
+            "chooseVideo": "Choose Video",
+            "fileName": "File Name",
+            "fileSize": "File Size",
+            "outputFormat": "Output Format",
+            "mp4": "MP4 Video",
+            "mp3": "MP3 Audio",
+            "convert": "Convert File",
+            "converting": "Converting...",
+            "loadingEngine": "Loading conversion engine...",
+            "preparing": "Preparing video...",
+            "completed": "Conversion completed successfully!",
+            "conversionError": "Unable to convert this file. Please try another video.",
+            "invalidFile": "Please select a valid video file.",
+            "fileTooLarge": "File size must not exceed 500 MB.",
+            "clear": "Clear",
+            "result": "Conversion Result",
+            "outputSize": "Output Size",
+            "download": "Download"
         }
     },
     "about": {

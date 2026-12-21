@@ -9,6 +9,7 @@ import QRCodeGenerator from "./QRCodeGenerator";
 import PercentageCalculator from "./PercentageCalculator";
 import VideoMetadataViewer from "./VideoMetadataViewer";
 import VideoCompressor from "./VideoCompressor";
+import VideoConverter from "./VideoConverter";
 
 type ToolSlug = Tool["slug"];
 
@@ -23,6 +24,7 @@ export const toolComponents: Partial<
     "percentage-calculator": PercentageCalculator,
     "video-metadata-viewer": VideoMetadataViewer,
     "video-compressor": VideoCompressor,
+    "video-converter": VideoConverter,
 };
 
 export function getToolComponent(slug: ToolSlug) {
