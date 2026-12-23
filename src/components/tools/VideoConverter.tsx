@@ -4,14 +4,25 @@ import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { FFmpeg } from "@ffmpeg/ffmpeg";
 import { fetchFile, toBlobURL } from "@ffmpeg/util";
+import { useWorkspace } from "@/components/workspace/useWorkspace";
+import { createFileResource } from "@/lib/workspace/file-manager";
+import type { FileResource } from "@/lib/workspace/types";
+import WorkspaceResourcePicker from "@/components/workspace/WorkspaceResourcePicker";
 
 type OutputFormat = "mp4" | "mp3";
 
 export default function VideoConverter() {
     const t = useTranslations("tools.videoConverter");
+    const { resources, addResource } = useWorkspace();
 
-    const [file, setFile] = useState<File | null>(null);
-    const [videoUrl, setVideoUrl] = useState("");
+    const [selectedResourceId, setSelectedResourceId] =
+        useState<string | null>(null);
+
+    const selectedResource = resources.find(
+        (resource): resource is FileResource =>
+            resource.id === selectedResourceId &&
+            resource.type === "file"
+    );
     const [format, setFormat] = useState<OutputFormat>("mp4");
     const [loading, setLoading] = useState(false);
     const [progress, setProgress] = useState(0);
@@ -25,10 +36,9 @@ export default function VideoConverter() {
 
     useEffect(() => {
         return () => {
-            if (videoUrl) URL.revokeObjectURL(videoUrl);
             if (outputUrl) URL.revokeObjectURL(outputUrl);
         };
-    }, [videoUrl, outputUrl]);
+    }, [outputUrl]);
 
     function handleFile(selectedFile?: File) {
         if (!selectedFile) return;
@@ -38,11 +48,13 @@ export default function VideoConverter() {
             return;
         }
 
-        if (videoUrl) URL.revokeObjectURL(videoUrl);
         if (outputUrl) URL.revokeObjectURL(outputUrl);
 
-        setFile(selectedFile);
-        setVideoUrl(URL.createObjectURL(selectedFile));
+        const resource = createFileResource(selectedFile);
+
+        addResource(resource);
+        setSelectedResourceId(resource.id);
+
         setOutputUrl("");
         setOutputSize(0);
         setProgress(0);
@@ -95,10 +107,11 @@ export default function VideoConverter() {
         return ffmpeg;
     }
 
-    async function convertVideo() {
-        if (!file) return;
 
-        if (file.size > 500 * 1024 * 1024) {
+    async function convertVideo() {
+        if (!selectedResource) return;
+
+        if (selectedResource.size > 500 * 1024 * 1024) {
             setError(t("fileTooLarge"));
             return;
         }
@@ -106,6 +119,9 @@ export default function VideoConverter() {
         setLoading(true);
         setProgress(0);
         setError("");
+
+        if (outputUrl) URL.revokeObjectURL(outputUrl);
+
         setOutputUrl("");
         setOutputSize(0);
         setStatus(t("preparing"));
@@ -119,7 +135,10 @@ export default function VideoConverter() {
         try {
             ffmpeg = await loadFFmpeg();
 
-            await ffmpeg.writeFile(inputName, await fetchFile(file));
+            await ffmpeg.writeFile(
+                inputName,
+                await fetchFile(selectedResource.file)
+            );
 
             setStatus(t("converting"));
 
@@ -194,12 +213,12 @@ export default function VideoConverter() {
         }
     }
 
+
+
     function clearAll() {
-        if (videoUrl) URL.revokeObjectURL(videoUrl);
         if (outputUrl) URL.revokeObjectURL(outputUrl);
 
-        setFile(null);
-        setVideoUrl("");
+        setSelectedResourceId(null);
         setOutputUrl("");
         setOutputSize(0);
         setProgress(0);
@@ -210,6 +229,7 @@ export default function VideoConverter() {
             inputRef.current.value = "";
         }
     }
+
 
     return (
         <section className="space-y-6 text-slate-900 dark:text-slate-100">
@@ -244,8 +264,32 @@ export default function VideoConverter() {
                 </button>
             </div>
 
+
+            {/* Workspace Resource Picker */}
+            <div className="rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+                <WorkspaceResourcePicker
+                    selectedResourceId={selectedResourceId}
+                    onSelect={(resource) => {
+                        if (outputUrl) {
+                            URL.revokeObjectURL(outputUrl);
+                        }
+
+                        setSelectedResourceId(resource.id);
+                        setOutputUrl("");
+                        setOutputSize(0);
+                        setProgress(0);
+                        setStatus("");
+                        setError("");
+
+                        if (inputRef.current) {
+                            inputRef.current.value = "";
+                        }
+                    }}
+                />
+            </div>
+
             {/* Selected file */}
-            {file && (
+            {selectedResource && (
                 <div className="space-y-5 rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
 
                     <div>
@@ -254,7 +298,7 @@ export default function VideoConverter() {
                         </h3>
 
                         <p className="mt-1 break-all text-sm text-slate-600 dark:text-slate-300">
-                            {file.name}
+                            {selectedResource.name}
                         </p>
                     </div>
 
@@ -264,7 +308,7 @@ export default function VideoConverter() {
                         </p>
 
                         <p className="mt-1 font-semibold">
-                            {formatFileSize(file.size)}
+                            {formatFileSize(selectedResource.size)}
                         </p>
                     </div>
 

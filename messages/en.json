@@ -29,6 +29,26 @@
         "workspace": "Tool Workspace",
         "workspaceDescription": "The workspace for this tool will be added here."
     },
+    "studios": {
+        "media": {
+            "title": "Media Studio",
+            "description": "An integrated workspace for video and YouTube tools.",
+            "youtube": "YouTube Preview",
+            "information": "Video Information",
+            "compress": "Compress Video",
+            "convert": "Convert Video"
+        },
+        "image": {
+            "title": "Image Studio",
+            "description": "An integrated workspace for compressing and managing images.",
+            "compress": "Compress Image"
+        },
+        "pdf": {
+            "title": "PDF Studio",
+            "description": "An integrated workspace for merging and managing PDF files.",
+            "merge": "Merge PDF Files"
+        }
+    },
     "navigation": {
         "home": "Home",
         "tools": "Tools",
@@ -54,6 +74,11 @@
         "title": "Useful tools for everyday tasks",
         "subtitle": "Useful online tools to make your work and study easier. Simple, convenient and free to use.",
         "allTools": "Explore All Tools",
+        "studiosTitle": "Explore our Studios",
+        "studiosDescription": "Powerful workspaces. Multiple tools. One place.",
+        "toolsTitle": "Explore our Tools",
+        "toolsDescription": "Quick tools for everyday tasks.",
+        "openStudio": "Open Studio",
         "categories": "Explore our tools",
         "categoryDescription": "Everything you need, organized in one place.",
         "supportTitle": "Support the Project",
@@ -220,6 +245,8 @@
             "reset": "Reset"
         },
         "videoMetadataViewer": {
+            "invalidFile": "Please select a valid video file.",
+            "metadataError": "Unable to read this video's information.",
             "uploadDescription": "Select a video file to view its information.",
             "chooseVideo": "Choose Video",
             "fileName": "File Name",
@@ -231,6 +258,24 @@
             "clear": "Clear"
         },
         "videoCompressor": {
+            "batchPreparing": "Preparing batch compression...",
+            "batchCompressing": "Compressing {current}/{total}: {name}",
+            "batchCompleted": "Batch compression completed.",
+            "batchProgress": "{progress}% completed",
+            "processing": "Processing...",
+            "compressSelected": "Compress selected videos ({count})",
+            "selectedVideos": "{count} video(s) selected.",
+            "batchResults": "Batch Compression Results",
+            "downloadAll": "Download All (.zip)",
+            "batchDownload": "Download",
+            "originalSize": "Original",
+            "compressedSize": "Compressed",
+            "saved": "Saved",
+            "failed": "Failed",
+            "zipError": "Could not create ZIP file.",
+            "fileReadError": "Cannot read file: {name}",
+            "unableToRead": "Unable to read compressed video.",
+            "batchFileError": "Compression failed.",
             "uploadDescription": "Select a video file to compress.",
             "chooseVideo": "Choose Video",
             "fileName": "File Name",
@@ -288,6 +333,7 @@
             "download": "Download"
         },
         "youtubePreview": {
+            "iframeTitle": "YouTube video preview",
             "youtubeUrl": "YouTube Video URL",
             "urlPlaceholder": "Paste a YouTube video URL here...",
             "analyze": "Analyze Video",
@@ -440,5 +486,43 @@
             }
         },
         "thankYou": "Thank you for using You May Need It!"
+    },
+    "Workspace": {
+        "label": "A BETTER WAY TO WORK",
+        "title": "Workspace",
+        "description": "Your files. Your tools. One shared workspace. We're building a simpler way to manage and use your resources across You May Need It!",
+        "status": "Coming Soon!"
+    },
+    "WorkspaceFileManager": {
+        "title": "Workspace Files",
+        "filesAvailable": "{count, plural, =0 {No files available} one {# file available} other {# files available}}",
+        "selected": "{count, plural, one {# selected} other {# selected}}",
+        "emptyTitle": "Your Workspace is empty",
+        "emptyDescription": "Upload files through this tool to get started.",
+        "selectAllAria": "Select all supported files",
+        "selectAllSupported": "Select all supported files",
+        "selectAll": "Select all files",
+        "selectFile": "Select {name}",
+        "unsupported": "Not supported by this tool",
+        "remove": "Remove",
+        "confirmRemove": "Remove this file from Workspace?",
+        "status": {
+            "ready": "Ready",
+            "processing": "Processing",
+            "completed": "Completed",
+            "error": "Error"
+        }
+    },
+    "WorkspaceResourcePicker": {
+        "title": "Workspace Files",
+        "multipleDescription": "Select multiple files from your Workspace.",
+        "singleDescription": "Select a file already uploaded to your Workspace.",
+        "empty": "No files available in Workspace.",
+        "selectAll": "Select all",
+        "selected": "{count, plural, one {# selected} other {# selected}}",
+        "selectedLabel": "Selected",
+        "choose": "Choose",
+        "select": "Select",
+        "useSelected": "Use {count} selected file(s)"
     }
 }

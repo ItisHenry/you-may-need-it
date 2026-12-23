@@ -1,7 +1,11 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { useTranslations } from "next-intl";
+import { useWorkspace } from "@/components/workspace/useWorkspace";
+import { createFileResource } from "@/lib/workspace/file-manager";
+import type { FileResource } from "@/lib/workspace/types";
+import WorkspaceResourcePicker from "@/components/workspace/WorkspaceResourcePicker";
 
 type VideoMetadata = {
     duration: number;
@@ -11,34 +15,35 @@ type VideoMetadata = {
 
 export default function VideoMetadataViewer() {
     const t = useTranslations("tools.videoMetadataViewer");
+    const { resources, addResource } = useWorkspace();
+    const [selectedResourceId, setSelectedResourceId] =
+        useState<string | null>(null);
 
-    const [file, setFile] = useState<File | null>(null);
-    const [videoUrl, setVideoUrl] = useState("");
+    const selectedResource = resources.find(
+        (resource): resource is FileResource =>
+            resource.id === selectedResourceId &&
+            resource.type === "file"
+    );
+
     const [metadata, setMetadata] = useState<VideoMetadata | null>(null);
     const [error, setError] = useState("");
 
     const inputRef = useRef<HTMLInputElement>(null);
 
-    useEffect(() => {
-        return () => {
-            if (videoUrl) {
-                URL.revokeObjectURL(videoUrl);
-            }
-        };
-    }, [videoUrl]);
 
     function handleFile(selectedFile?: File) {
         if (!selectedFile) return;
 
         if (!selectedFile.type.startsWith("video/")) {
-            setError(t("unknown"));
+            setError(t("invalidFile"));
             return;
         }
 
-        const newUrl = URL.createObjectURL(selectedFile);
+        const resource = createFileResource(selectedFile);
 
-        setFile(selectedFile);
-        setVideoUrl(newUrl);
+        addResource(resource);
+        setSelectedResourceId(resource.id);
+
         setMetadata(null);
         setError("");
     }
@@ -81,8 +86,7 @@ export default function VideoMetadataViewer() {
     }
 
     function clearAll() {
-        setFile(null);
-        setVideoUrl("");
+        setSelectedResourceId(null);
         setMetadata(null);
         setError("");
 
@@ -122,37 +126,53 @@ export default function VideoMetadataViewer() {
                 </button>
             </div>
 
+            {/* Workspace Resource Picker */}
+            <div className="rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+                <WorkspaceResourcePicker
+                    selectedResourceId={selectedResourceId}
+                    onSelect={(resource) => {
+                        setSelectedResourceId(resource.id);
+                        setMetadata(null);
+                        setError("");
+
+                        if (inputRef.current) {
+                            inputRef.current.value = "";
+                        }
+                    }}
+                />
+            </div>
+
             {/* Hidden Video Element */}
-            {videoUrl && (
+            {selectedResource && (
                 <video
-                    src={videoUrl}
+                    src={selectedResource.url}
                     preload="metadata"
                     onLoadedMetadata={handleMetadataLoaded}
-                    onError={() => setError(t("unknown"))}
+                    onError={() => setError(t("metadataError"))}
                     className="hidden"
                 />
             )}
 
             {/* Video Information */}
-            {file && (
+            {selectedResource && (
                 <section className="space-y-4 rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
                     <h3 className="text-lg font-semibold">
                         {t("fileName")}
                     </h3>
 
                     <p className="break-all text-sm text-slate-600 dark:text-slate-300">
-                        {file.name}
+                        {selectedResource.name}
                     </p>
 
                     <div className="grid gap-4 sm:grid-cols-2">
                         <MetadataItem
                             label={t("fileType")}
-                            value={file.type || t("unknown")}
+                            value={selectedResource.mimeType || t("unknown")}
                         />
 
                         <MetadataItem
                             label={t("fileSize")}
-                            value={formatFileSize(file.size)}
+                            value={formatFileSize(selectedResource.size)}
                         />
 
                         <MetadataItem

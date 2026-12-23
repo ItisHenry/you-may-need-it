@@ -8,13 +8,14 @@ import { useTranslations } from "next-intl";
 import { tools } from "@/registry/tools";
 import {
   FileText,
-  Image,
+  Image as ImageIcon,
   Type,
   Code2,
   QrCode,
   Calculator,
   Video,
   Search,
+  Clapperboard,
 } from "lucide-react";
 
 function normalizeText(text: string) {
@@ -36,7 +37,7 @@ function matchesSearch(text: string, keyword: string) {
 }
 const categories = [
   { icon: FileText, id: "pdf" },
-  { icon: Image, id: "image" },
+  { icon: ImageIcon, id: "image" },
   { icon: Type, id: "text" },
   { icon: Code2, id: "developer" },
   { icon: QrCode, id: "qr" },
@@ -71,6 +72,9 @@ export default function Home() {
 
   const t = useTranslations("home");
   const common = useTranslations("common");
+  const studioT = useTranslations("studios.media");
+  const imageStudioT = useTranslations("studios.image");
+  const pdfStudioT = useTranslations("studios.pdf");
 
   const keyword = normalizeText(searchTerm);
 
@@ -339,18 +343,113 @@ export default function Home() {
         </section>
       )}
 
-      {/* Categories */}
+
+      {/* Studios */}
+      <section
+        id="studios"
+        className="mx-auto max-w-6xl px-6 pb-12"
+      >
+        <div className="mb-8">
+          <h2 className="text-2xl font-bold text-slate-900 dark:text-white">
+            {t("studiosTitle")}
+          </h2>
+
+          <p className="mt-2 text-slate-600 dark:text-slate-400">
+            {t("studiosDescription")}
+          </p>
+        </div>
+
+        {/* Media Studio */}
+        <Link
+          href="/studios/media"
+          className="flex flex-col gap-4 rounded-2xl border border-blue-200 bg-gradient-to-r from-blue-50 to-white p-6 transition hover:-translate-y-1 hover:shadow-lg dark:border-blue-900 dark:from-blue-950/40 dark:to-slate-900 sm:flex-row sm:items-center sm:justify-between"
+        >
+          <div className="flex items-center gap-4">
+            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-blue-100 text-blue-600 dark:bg-blue-900 dark:text-blue-300">
+              <Clapperboard size={30} strokeWidth={1.8} />
+            </div>
+
+            <div>
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                {studioT("title")}
+              </h3>
+
+              <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+                {studioT("description")}
+              </p>
+            </div>
+          </div>
+
+          <span className="whitespace-nowrap rounded-lg bg-blue-600 px-5 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-blue-700">
+            {t("openStudio")} →
+          </span>
+        </Link>
+
+        {/* Image Studio */}
+        <Link
+          href="/studios/image"
+          className="mt-4 flex flex-col gap-4 rounded-2xl border border-purple-200 bg-gradient-to-r from-purple-50 to-white p-6 transition hover:-translate-y-1 hover:shadow-lg dark:border-purple-900 dark:from-purple-950/40 dark:to-slate-900 sm:flex-row sm:items-center sm:justify-between"
+        >
+          <div className="flex items-center gap-4">
+            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-purple-100 text-purple-600 dark:bg-purple-900 dark:text-purple-300">
+              <ImageIcon size={30} strokeWidth={1.8} />
+            </div>
+
+            <div>
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                {imageStudioT("title")}
+              </h3>
+
+              <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+                {imageStudioT("description")}
+              </p>
+            </div>
+          </div>
+
+          <span className="whitespace-nowrap rounded-lg bg-purple-600 px-5 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-purple-700">
+            Open Studio →
+          </span>
+        </Link>
+
+        {/* PDF Studio */}
+        <Link
+          href="/studios/pdf"
+          className="mt-4 flex flex-col gap-4 rounded-2xl border border-red-200 bg-gradient-to-r from-red-50 to-white p-6 transition hover:-translate-y-1 hover:shadow-lg dark:border-red-900 dark:from-red-950/40 dark:to-slate-900 sm:flex-row sm:items-center sm:justify-between"
+        >
+          <div className="flex items-center gap-4">
+            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-red-100 text-red-600 dark:bg-red-900 dark:text-red-300">
+              <FileText size={30} strokeWidth={1.8} />
+            </div>
+
+            <div>
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                {pdfStudioT("title")}
+              </h3>
+
+              <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+                {pdfStudioT("description")}
+              </p>
+            </div>
+          </div>
+
+          <span className="whitespace-nowrap rounded-lg bg-red-600 px-5 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-red-700">
+            Open Studio →
+          </span>
+        </Link>
+      </section>
+
+      {/* Tools */}
       <section
         id="tools"
         className="mx-auto max-w-6xl px-6 pb-20"
       >
         <div className="mb-8">
           <h2 className="text-2xl font-bold text-slate-900 dark:text-white">
-            {t("categories")}
+            {t("toolsTitle")}
           </h2>
 
           <p className="mt-2 text-slate-600 dark:text-slate-400">
-            {t("categoryDescription")}
+            {t("toolsDescription")}
           </p>
         </div>
 
@@ -363,8 +462,6 @@ export default function Home() {
             const activeTools = categoryTools.filter(
               (tool) => tool.status === "active"
             );
-
-            const firstActiveTool = activeTools[0];
 
             return (
               <Link

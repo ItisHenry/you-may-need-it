@@ -13,6 +13,7 @@ import { routing } from "@/i18n/routing";
 import { validateApplication } from "@/validation";
 import { getToolComponent } from "@/components/tools";
 import ToolLayout from "@/components/tool-ui/ToolLayout";
+import MediaStudio from "@/components/studios/MediaStudio";
 
 validateApplication();
 
@@ -36,6 +37,12 @@ const toolTranslationKeys = {
 } as const;
 
 type TranslatableToolSlug = keyof typeof toolTranslationKeys;
+const mediaStudioTabs = {
+    "youtube-preview": "youtube",
+    "video-metadata-viewer": "information",
+    "video-compressor": "compress",
+    "video-converter": "convert",
+} as const;
 
 export function generateStaticParams() {
     return routing.locales.flatMap((locale) =>
@@ -149,20 +156,31 @@ async function ToolDetails({ params }: ToolPageProps) {
             </div>
         );
     } else {
-        const ToolComponent = getToolComponent(tool.slug);
+        const mediaTab =
+            mediaStudioTabs[
+            tool.slug as keyof typeof mediaStudioTabs
+            ];
 
-        workspace = ToolComponent ? (
-            createElement(ToolComponent)
-        ) : (
-            <div className="rounded-xl bg-slate-50 p-5 dark:bg-slate-800">
-                <h2 className="font-semibold">
-                    {pageT("workspace")}
-                </h2>
-                <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
-                    {pageT("workspaceDescription")}
-                </p>
-            </div>
-        );
+        if (mediaTab) {
+            workspace = createElement(MediaStudio, {
+                initialTab: mediaTab,
+            });
+        } else {
+            const ToolComponent = getToolComponent(tool.slug);
+
+            workspace = ToolComponent ? (
+                createElement(ToolComponent)
+            ) : (
+                <div className="rounded-xl bg-slate-50 p-5 dark:bg-slate-800">
+                    <h2 className="font-semibold">
+                        {pageT("workspace")}
+                    </h2>
+                    <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
+                        {pageT("workspaceDescription")}
+                    </p>
+                </div>
+            );
+        }
     }
 
     const relatedTools = tool.relatedTools.flatMap((relatedSlug) => {

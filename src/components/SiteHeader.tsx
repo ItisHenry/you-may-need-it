@@ -40,6 +40,12 @@ export default function SiteHeader() {
                     <Link href="/about" className="hover:text-blue-600 dark:hover:text-blue-400">
                         {t("about")}
                     </Link>
+                    <Link
+                        href="/workspace"
+                        className="hover:text-blue-600 dark:hover:text-blue-400"
+                    >
+                        Workspace
+                    </Link>
 
                     <Link href="/#support" className="hover:text-blue-600 dark:hover:text-blue-400">
                         {t("support")}

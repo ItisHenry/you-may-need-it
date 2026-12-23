@@ -12,6 +12,7 @@
     "@ffmpeg/core": "^0.12.10",
     "@ffmpeg/ffmpeg": "^0.12.15",
     "@ffmpeg/util": "^0.12.2",
+    "jszip": "^3.10.2",
     "lucide-react": "^1.94.0",
     "next": "16.5.1",
     "next-intl": "^4.17.3",

@@ -29,6 +29,26 @@
         "workspace": "Khu vực công cụ",
         "workspaceDescription": "Khu vực làm việc của công cụ này sẽ được bổ sung trong thời gian tới."
     },
+    "studios": {
+        "media": {
+            "title": "Media Studio",
+            "description": "Không gian làm việc tập trung cho video và YouTube.",
+            "youtube": "Xem trước YouTube",
+            "information": "Thông tin video",
+            "compress": "Nén video",
+            "convert": "Chuyển đổi video"
+        },
+        "image": {
+            "title": "Image Studio",
+            "description": "Không gian làm việc tập trung để nén và quản lý hình ảnh.",
+            "compress": "Nén hình ảnh"
+        },
+        "pdf": {
+            "title": "PDF Studio",
+            "description": "Không gian làm việc tập trung để ghép và quản lý tài liệu PDF.",
+            "merge": "Ghép file PDF"
+        }
+    },
     "navigation": {
         "home": "Trang chủ",
         "tools": "Công cụ",
@@ -54,6 +74,11 @@
         "title": "Công cụ hữu ích cho công việc hằng ngày",
         "subtitle": "Những công cụ trực tuyến giúp việc học tập và công việc trở nên dễ dàng hơn. Đơn giản, tiện lợi và miễn phí.",
         "allTools": "Khám phá tất cả công cụ",
+        "studiosTitle": "Khám phá các Studio",
+        "studiosDescription": "Không gian làm việc chuyên biệt. Nhiều công cụ. Tất cả tại một nơi.",
+        "toolsTitle": "Khám phá các công cụ",
+        "toolsDescription": "Những công cụ tiện ích cho công việc hằng ngày.",
+        "openStudio": "Mở Studio",
         "categories": "Khám phá các công cụ",
         "categoryDescription": "Mọi tiện ích bạn cần, được sắp xếp tại một nơi.",
         "supportTitle": "Ủng hộ dự án",
@@ -220,6 +245,8 @@
             "reset": "Đặt lại"
         },
         "videoMetadataViewer": {
+            "invalidFile": "Vui lòng chọn một tệp video hợp lệ.",
+            "metadataError": "Không thể đọc thông tin của video này.",
             "uploadDescription": "Chọn một tệp video để xem thông tin.",
             "chooseVideo": "Chọn video",
             "fileName": "Tên tệp",
@@ -231,6 +258,23 @@
             "clear": "Xóa"
         },
         "videoCompressor": {
+            "batchPreparing": "Đang chuẩn bị nén hàng loạt...",
+            "batchCompressing": "Đang nén {current}/{total}: {name}",
+            "batchCompleted": "Đã hoàn tất nén hàng loạt.",
+            "batchProgress": "Hoàn thành {progress}%",
+            "processing": "Đang xử lý...",
+            "compressSelected": "Nén {count} video đã chọn",
+            "selectedVideos": "Đã chọn {count} video.",
+            "batchResults": "Kết quả nén hàng loạt",
+            "downloadAll": "Tải tất cả (.zip)",
+            "originalSize": "Dung lượng gốc",
+            "compressedSize": "Dung lượng sau nén",
+            "saved": "Đã tiết kiệm",
+            "failed": "Thất bại",
+            "zipError": "Không thể tạo tệp ZIP.",
+            "fileReadError": "Không thể đọc tệp: {name}",
+            "unableToRead": "Không thể đọc video đã nén.",
+            "batchFileError": "Nén video thất bại.",
             "uploadDescription": "Chọn một tệp video để nén.",
             "chooseVideo": "Chọn video",
             "fileName": "Tên tệp",
@@ -288,6 +332,7 @@
             "download": "Tải xuống"
         },
         "youtubePreview": {
+            "iframeTitle": "Xem trước video YouTube",
             "youtubeUrl": "Đường dẫn video YouTube",
             "urlPlaceholder": "Dán đường dẫn video YouTube vào đây...",
             "analyze": "Phân tích video",
@@ -440,5 +485,43 @@
             }
         },
         "thankYou": "Cảm ơn bạn đã sử dụng You May Need It!"
+    },
+    "Workspace": {
+        "label": "KHÔNG GIAN LÀM VIỆC THÔNG MINH",
+        "title": "Workspace",
+        "description": "Tệp của bạn. Công cụ của bạn. Một không gian làm việc chung. Chúng tôi đang xây dựng cách đơn giản hơn để quản lý và sử dụng tài nguyên trên You May Need It!",
+        "status": "Sắp ra mắt!"
+    },
+    "WorkspaceFileManager": {
+        "title": "Tệp trong Workspace",
+        "filesAvailable": "{count, plural, =0 {Chưa có tệp nào} other {Có # tệp}}",
+        "selected": "Đã chọn {count} tệp",
+        "emptyTitle": "Workspace của bạn đang trống",
+        "emptyDescription": "Tải tệp lên bằng công cụ này để bắt đầu.",
+        "selectAllAria": "Chọn tất cả tệp được hỗ trợ",
+        "selectAllSupported": "Chọn tất cả tệp được hỗ trợ",
+        "selectAll": "Chọn tất cả tệp",
+        "selectFile": "Chọn {name}",
+        "unsupported": "Công cụ này không hỗ trợ tệp này",
+        "remove": "Xóa",
+        "confirmRemove": "Bạn có chắc muốn xóa tệp này khỏi Workspace?",
+        "status": {
+            "ready": "Sẵn sàng",
+            "processing": "Đang xử lý",
+            "completed": "Hoàn tất",
+            "error": "Lỗi"
+        }
+    },
+    "WorkspaceResourcePicker": {
+        "title": "Tệp trong Workspace",
+        "multipleDescription": "Chọn nhiều tệp từ Workspace của bạn.",
+        "singleDescription": "Chọn một tệp đã được tải lên Workspace.",
+        "empty": "Không có tệp nào trong Workspace.",
+        "selectAll": "Chọn tất cả",
+        "selected": "Đã chọn {count} tệp",
+        "selectedLabel": "Đã chọn",
+        "choose": "Chọn",
+        "select": "Chọn",
+        "useSelected": "Sử dụng {count} tệp đã chọn"
     }
 }

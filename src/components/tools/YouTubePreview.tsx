@@ -93,7 +93,7 @@ export default function YouTubePreview() {
                     <div className="aspect-video overflow-hidden rounded-xl bg-black">
                         <iframe
                             src={`https://www.youtube-nocookie.com/embed/${videoId}`}
-                            title="YouTube video preview"
+                            title={t("iframeTitle")}
                             className="h-full w-full"
                             allowFullScreen
                             referrerPolicy="strict-origin-when-cross-origin"

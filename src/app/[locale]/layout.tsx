@@ -6,6 +6,7 @@ import * as rootParams from "next/root-params";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
 import { notFound } from "next/navigation";
+import WorkspaceProvider from "@/components/workspace/WorkspaceProvider";
 
 import "../globals.css";
 import SiteHeader from "@/components/SiteHeader";
@@ -131,9 +132,11 @@ export default async function RootLayout({
     >
       <body className="flex min-h-full flex-col">
         <NextIntlClientProvider messages={messages}>
-          <SiteHeader />
-          {children}
-          <SiteFooter />
+          <WorkspaceProvider>
+            <SiteHeader />
+            {children}
+            <SiteFooter />
+          </WorkspaceProvider>
         </NextIntlClientProvider>
 
         <Script
